@@ -9,6 +9,10 @@ designing, building, reviewing and maintaining software.
 - **`.claude/agents/`**: one file per agent.
 - **`ops/DEPLOY_RUNBOOK.md`**: VPS deploy template (Nginx + Gunicorn).
 - **`pipeline/`**: ideal client profile and sender details used by outreach.
+- **[docs/NEW_CLIENT_PROJECT.md](docs/NEW_CLIENT_PROJECT.md)**: how to start a client project and
+  how the agents learn from each one.
+- **`.claude/playbooks/`**: shared lessons from past projects; **`.claude/skills/`**: new-client-project, lesson, retro.
+- **`scripts/install-agents`**: installs the agents and rules into a client repo.
 - **`scripts/admin-get`**: read-only access to trickshot.tech admin data (needs `TRICKSHOT_AGENT_KEY`).
 
 ## Using it

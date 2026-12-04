@@ -59,6 +59,16 @@ The agency's own Django + React app (repo `Trick-shot/trickshotTech`) is where c
 
 See `WORKFLOW.md` for the full standard workflow.
 
+## Learning loop (every agent, every project)
+- Before a task, read `.claude/playbooks/README.md` and the playbooks that match it, and the
+  project's `LESSONS.md` if there is one.
+- When something surprises you (a fix that took more than one try, review or client feedback,
+  a wrong estimate, a deploy gotcha), log it with the `lesson` skill in the project's `LESSONS.md`.
+- At milestones and after launch, the `retro` skill proposes reusable lessons for the shared
+  playbooks here, through a pull request the owner approves.
+- Each client project has its own repo with these rules and agents installed by
+  `scripts/install-agents` (see `docs/NEW_CLIENT_PROJECT.md`).
+
 ## Code principles
 - Least code that fully solves the problem. Reuse before adding.
 - Readable names, small functions, consistent patterns, tests for changed behaviour.
@@ -66,6 +76,10 @@ See `WORKFLOW.md` for the full standard workflow.
 
 ## Folder layout
 - `pipeline/` — icp.md, sender.md, prospects.md, outreach-log.md
-- `projects/<client>/` — brief.md, plan.md, design-system.md
+- `projects/<client>/` — brief.md, plan.md, design-system.md (in the client's own repo)
+- `.claude/playbooks/` — shared lessons, grown from every project
+- `.claude/skills/` — new-client-project, lesson, retro
+- `templates/client-repo/` — starting files for a new client repo
+- `scripts/` — admin-get, install-agents
 - `ops/` — DEPLOY_RUNBOOK.md, Sentry triage reports
 - `.claude/agents/` — agent definitions

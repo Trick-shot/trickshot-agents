@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# Copy the agency's agents, house rules, skills and playbooks into a client project repo.
+# Safe to run again: shared files are refreshed, the project's own files are never overwritten.
+#
+#   scripts/install-agents <path-to-client-repo> <client-slug>
+#   scripts/install-agents ../cafe-haneul-web cafe-haneul
+set -euo pipefail
+
+target="${1:?usage: scripts/install-agents <path-to-client-repo> <client-slug>}"
+slug="${2:?usage: scripts/install-agents <path-to-client-repo> <client-slug>}"
+[[ "$slug" =~ ^[a-z0-9-]+$ ]] || { echo "client-slug must be lowercase letters, digits and dashes" >&2; exit 2; }
+[[ -d "$target" ]] || { echo "no such folder: $target" >&2; exit 2; }
+
+src="$(cd "$(dirname "$0")/.." && pwd)"
+target="$(cd "$target" && pwd)"
+[[ "$src" != "$target" ]] || { echo "target is the agents repo itself" >&2; exit 2; }
+
+# Agents that work on client projects (lead-scout and outreach-writer stay in this repo).
+agents=(project-planner ux-designer engineer code-reviewer ops-maintainer client-relations)
+skills=(lesson retro)
+
+# 1. Shared files: always refreshed from this repo.
+mkdir -p "$target/.claude/agents" "$target/.claude/skills" "$target/scripts" "$target/pipeline" "$target/ops"
+for a in "${agents[@]}"; do cp "$src/.claude/agents/$a.md" "$target/.claude/agents/"; done
+for s in "${skills[@]}"; do rm -rf "$target/.claude/skills/$s"; cp -R "$src/.claude/skills/$s" "$target/.claude/skills/"; done
+rm -rf "$target/.claude/playbooks"; cp -R "$src/.claude/playbooks" "$target/.claude/playbooks"
+cp "$src/CLAUDE.md" "$target/.claude/AGENCY.md"
+cp "$src/scripts/admin-get" "$target/scripts/"
+cp "$src/pipeline/sender.md" "$target/pipeline/"
+cp "$src/ops/DEPLOY_RUNBOOK.md" "$target/ops/"
+version="$(git -C "$src" rev-parse --short HEAD 2>/dev/null || echo unknown)"
+printf 'trickshot-agents %s, installed %s\n' "$version" "$(date +%F)" > "$target/.claude/AGENCY_VERSION"
+
+# 2. The project's own files: created once, never overwritten.
+create() { # create <template> <destination>
+  [[ -e "$2" ]] && return 0
+  mkdir -p "$(dirname "$2")"
+  sed "s/{{slug}}/$slug/g; s/{{date}}/$(date +%F)/g" "$1" > "$2"
+  echo "created ${2#"$target"/}"
+}
+tpl="$src/templates/client-repo"
+create "$tpl/CLAUDE.md" "$target/CLAUDE.md"
+grep -q '@.claude/AGENCY.md' "$target/CLAUDE.md" ||
+  printf '\n## Agency rules\n@.claude/AGENCY.md\n' >> "$target/CLAUDE.md"
+create "$tpl/LESSONS.md" "$target/LESSONS.md"
+for f in brief.md links.md client-log.md; do create "$tpl/project/$f" "$target/projects/$slug/$f"; done
+
+echo "agents $version installed in $target"
