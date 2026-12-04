@@ -14,6 +14,7 @@ agent or you), one output, and a gate where you approve before the next stage st
 | 7 | Build | engineer → code-reviewer | Branch + PR with tests, review notes | Client's GitHub repo | **You merge** |
 | 8 | Deploy | ops-maintainer prepares, you run | Deploy checklist + commands | `ops/DEPLOY_RUNBOOK.md`, VPS | **You deploy** |
 | 9 | Maintain | ops-maintainer | Sentry triage, fix PRs | `ops/triage-<date>.md`, Sentry | **You merge and deploy fixes** |
+| — | Client care (stages 5–9) | client-relations | Reply drafts to client messages, feedback and reviews | Zoho Mail drafts (hello@), `projects/<client>/reply-drafts.md`, `client-log.md` | **You send every reply** |
 
 After stage 5 is agreed, the job continues as a Project in /admin › Projects; the client
 follows it in the portal. Agents keep their working files in this repo; /admin stays the
@@ -26,6 +27,8 @@ projects/<client-slug>/
   plan.md            project-planner output
   quotation.md       line items for /admin › Quotations
   design-system.md   tokens + components (mirrors Figma)
+  reply-drafts.md    client-relations drafts for /admin › Messages
+  client-log.md      what the client asked and what was drafted
   links.md           Figma file, GitHub repo, Sentry project, live URL
 ```
 
@@ -37,3 +40,4 @@ projects/<client-slug>/
 ## Cadence (proposed; nothing is scheduled until you approve it)
 - **Weekly**: lead-scout finds 10 prospects; outreach-writer drafts messages for the best 5.
 - **Daily**: ops-maintainer triages new Sentry issues across all projects.
+- **Daily**: client-relations drafts replies to unanswered client messages.

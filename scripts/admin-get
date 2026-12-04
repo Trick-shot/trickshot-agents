@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Read-only access to the trickshot.tech admin data for agents (Agent API, docs/AGENT_API.md
+# in Trick-shot/trickshotTech). GET only; the key comes from the environment and is never printed.
+#
+#   scripts/admin-get me
+#   scripts/admin-get messages
+#   scripts/admin-get "clients?q=cafe"
+set -euo pipefail
+
+path="${1:?usage: scripts/admin-get <path>, e.g. messages or projects/pr_abc123}"
+if [[ ! "$path" =~ ^[A-Za-z0-9_/?=\&.%+-]+$ || "$path" == *..* ]]; then
+  echo "admin-get: refusing path '$path'" >&2
+  exit 2
+fi
+: "${TRICKSHOT_AGENT_KEY:?Set TRICKSHOT_AGENT_KEY (ask the owner; never paste it in chat or a file in this repo)}"
+base="${TRICKSHOT_API_BASE:-https://trickshot.tech/api/agent/v1}"
+
+# The header goes in on stdin so the key never shows in the process list.
+printf 'header = "Authorization: Bearer %s"\n' "$TRICKSHOT_AGENT_KEY" |
+  curl --silent --show-error --fail-with-body --max-time 30 --config - "$base/$path"
+echo
