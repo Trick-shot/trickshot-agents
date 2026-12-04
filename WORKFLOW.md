@@ -14,7 +14,7 @@ agent or you), one output, and a gate where you approve before the next stage st
 | 7 | Build | engineer → code-reviewer | Branch + PR with tests, review notes | Client's GitHub repo | **You merge** |
 | 8 | Deploy | ops-maintainer prepares, you run | Deploy checklist + commands | `ops/DEPLOY_RUNBOOK.md`, VPS | **You deploy** |
 | 9 | Maintain | ops-maintainer | Sentry triage, fix PRs | `ops/triage-<date>.md`, Sentry | **You merge and deploy fixes** |
-| — | Client care (stages 5–9) | client-relations | Reply drafts to client messages, feedback and reviews | Gmail drafts, `projects/<client>/reply-drafts.md`, `client-log.md` | **You send every reply** |
+| — | Client care (stages 5–9) | client-relations | Reply drafts to client messages, feedback and reviews | Zoho Mail drafts (hello@), `projects/<client>/reply-drafts.md`, `client-log.md` | **You send every reply** |
 
 After stage 5 is agreed, the job continues as a Project in /admin › Projects; the client
 follows it in the portal. Agents keep their working files in this repo; /admin stays the

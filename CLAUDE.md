@@ -16,7 +16,7 @@ website, or only an unprofessional one (see `pipeline/icp.md`).
 - Websites usually ship in 4–8 weeks, mobile apps in 8–16.
 
 ## Approval gates (never skip)
-1. No email is sent to a real person by an agent. Agents create Gmail drafts; the owner sends.
+1. No email is sent to a real person by an agent. Agents create drafts (Gmail for outreach, Zoho Mail hello@ for clients); the owner sends.
 2. No proposal, estimate or price goes to a client without the owner's approval.
 3. No PR is merged, and nothing is deployed to production, without the owner's approval.
 4. No Sentry issue is resolved/ignored and no alert rule is changed without approval.
@@ -38,7 +38,7 @@ website, or only an unprofessional one (see `pipeline/icp.md`).
 |---|---|
 | Research, leads, planning | Web search, browser, Google Drive/Docs |
 | Outreach | Gmail (drafts only) |
-| Client relations | Work mailbox in Gmail (drafts only), Agent API (read-only) |
+| Client relations | hello@trickshot.tech on Zoho Mail (drafts only), Agent API (read-only) |
 | UI/UX | Figma (designs, design system), IconScout (icons, illustrations, Lottie) |
 | Code | GitHub, the stack above |
 | Deploy | VPS over SSH, run by the owner (agents prepare the commands) |
