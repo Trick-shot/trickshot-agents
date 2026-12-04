@@ -9,7 +9,11 @@
 - Naver Map and Kakao Map listings (no "website" field, or a link that only goes to Instagram/blog).
 - Instagram and Naver Blog mentions, Google Maps for foreigner-facing places.
 
+## Market
+South Korea only, for now.
+
 ## What we offer them
+- Startup package: online from $250, paid in three parts (see trickshot.tech).
 - A fast, mobile-first bilingual (Korean/English) site: menu, hours, map, photos, reservation or inquiry form.
 - Optional: online ordering/reservations, admin panel to edit the menu, KakaoTalk channel link.
 

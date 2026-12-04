@@ -8,6 +8,13 @@ should produce work that is ready to review, not work that needs redoing.
 Target clients: restaurants, cafes and organisations in South Korea that have no
 website, or only an unprofessional one (see `pipeline/icp.md`).
 
+## What we promise clients (from trickshot.tech; every agent must keep these true)
+- A written scope, timeline and **fixed price within 3 working days** of the enquiry.
+- Price agreed in writing before work starts; no surprise invoices.
+- Weekly demos of working software; support after launch.
+- Startup packages: online **from $250, paid in three parts**.
+- Websites usually ship in 4–8 weeks, mobile apps in 8–16.
+
 ## Approval gates (never skip)
 1. No email is sent to a real person by an agent. Agents create Gmail drafts; the owner sends.
 2. No proposal, estimate or price goes to a client without the owner's approval.
@@ -16,10 +23,11 @@ website, or only an unprofessional one (see `pipeline/icp.md`).
 
 ## Default stack (confirmed by the owner, 4 Dec 2026)
 - Backend: Python + Django (Django REST Framework for APIs), **MySQL** in production (SQLite locally and in tests).
-- Web frontend: React. New client projects use JavaScript unless the owner says otherwise; the agency's own site (trickshotTech) uses TypeScript + MUI, so match it there.
+- Web frontend: React with **TypeScript** (all new client projects and the agency's own site).
 - Mobile: React Native.
 - Deployment: the agency's **VPS**, Django under **Gunicorn** (systemd service, unix socket) behind **Nginx**, TLS by Certbot. See `ops/DEPLOY_RUNBOOK.md`.
 - Errors and performance: **Sentry** in Django, React and React Native from day one, with release and environment set.
+- Payments: ClickPesa today (TZS/USD in /admin). A global payment method is planned; Korean clients are paid in KRW for now (method to be decided).
 - Korean market defaults: Korean + English content, mobile-first, Naver Map/Kakao Map links, KakaoTalk channel contact.
 
 ## Tools each job uses

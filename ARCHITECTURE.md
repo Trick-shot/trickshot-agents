@@ -52,10 +52,11 @@ and you can edit anything in between:
 ## Decided
 - Agency: Trickshot.tech, owner based in South Korea. Control center: trickshot.tech (/admin + client portal).
 - Clients: restaurants and organisations without a (professional) site. See `pipeline/icp.md`.
-- Stack: Django + MySQL, React (JavaScript), React Native. VPS with Gunicorn + Nginx. Sentry everywhere.
+- Stack: Django + MySQL, React + TypeScript, React Native. VPS with Gunicorn + Nginx. Sentry everywhere.
 - Design: Figma + IconScout.
 - Files live in this repo; clients, quotations, money and project status live in /admin.
 
 ## Still open
-- Which city/area to search first, and whether to also search the market the control center already serves (it is set up for TZS and ClickPesa).
+- Which city/area in Korea to search first (Korea only for now).
+- A global payment method, and how Korean clients pay.
 - Outreach channel mix, given Korea's consent rules for advertising email.
