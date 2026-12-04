@@ -26,11 +26,12 @@ the agents do the legwork and stop at clearly marked approval gates.
 | **ux-designer** | Designs from the user's problem outward: flows first, then a small token-based design system, then screens. Explicit anti-"AI look" rules. | Figma, IconScout | Figma file + `design-system.md` |
 | **engineer** | Implements the plan and design with small, readable, tested code. Follows the house rules in `CLAUDE.md`. | Code tools, GitHub | Branch + draft PR |
 | **code-reviewer** | Reviews every PR for correctness, security, needless code, and maintainability before you see it. Read-only. | Code tools (read-only) | Review notes |
+| **client-relations** | Reads client messages, feedback and reviews (work mailbox + Agent API) and drafts replies in the client's language. Flags scope, money and date questions for you. | Gmail **drafts only**, Agent API (read-only) | Gmail drafts + `reply-drafts.md` |
 | **ops-maintainer** | Watches Sentry, groups and prioritises errors, finds root cause, opens a fix PR with a test, and handles deploy checklists. | Sentry, GitHub | Triage report + fix PRs |
 
 ## Approval gates (you, every time)
 
-1. **Before any email reaches a real prospect.** Agents only create Gmail *drafts*. You read and press send. (Hard rule; the agent has no send tool.)
+1. **Before any email or message reaches a real prospect or client.** Agents only create *drafts*. You read and press send. (Hard rule; the agents have no send tool.)
 2. **Before a proposal or estimate goes to a client.**
 3. **Before design is handed to engineering.**
 4. **Before merging any PR.**

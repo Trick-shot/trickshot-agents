@@ -38,6 +38,7 @@ website, or only an unprofessional one (see `pipeline/icp.md`).
 |---|---|
 | Research, leads, planning | Web search, browser, Google Drive/Docs |
 | Outreach | Gmail (drafts only) |
+| Client relations | Work mailbox in Gmail (drafts only), Agent API (read-only) |
 | UI/UX | Figma (designs, design system), IconScout (icons, illustrations, Lottie) |
 | Code | GitHub, the stack above |
 | Deploy | VPS over SSH, run by the owner (agents prepare the commands) |
@@ -51,6 +52,10 @@ The agency's own Django + React app (repo `Trick-shot/trickshotTech`) is where c
   - A cold prospect is **not** a lead. Prospects live in `pipeline/` in this repo. Only when a prospect replies or asks for a quote does the owner add them in /admin › Leads › Add lead.
   - Quotations are built and sent from /admin › Quotations (owner sends). Agents prepare the line items.
   - Agents never sign in to /admin, never touch the live database, and never change the live site.
+  - Agents read admin data only through the **Agent API** (`scripts/admin-get <path>`), with a
+    read-only key per agent in `TRICKSHOT_AGENT_KEY`. The owner makes and revokes keys on the
+    server (`manage.py agent_key`, see `docs/AGENT_API.md` in `Trick-shot/trickshotTech`).
+    A key is never written to this repo, a chat, a doc or an email.
 
 See `WORKFLOW.md` for the full standard workflow.
 
