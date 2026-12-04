@@ -12,7 +12,7 @@ the agents do the legwork and stop at clearly marked approval gates.
  lead-scout ──► outreach-writer ──► project-planner ──► ux-designer ──► engineer ──► code-reviewer ──► ops-maintainer
      │               │  [GATE 1]           │  [GATE 2]       │ [GATE 3]      │            │ [GATE 4]          │ [GATE 5]
      ▼               ▼                     ▼                 ▼               ▼            ▼                   ▼
-  leads.md      Gmail DRAFTS only     proposal + spec    design system   code on a    review notes     Sentry triage,
+  prospects.md      Gmail DRAFTS only     proposal + spec    design system   code on a    review notes     Sentry triage,
   (scored)      (you press send)      + architecture     + screens       branch + PR  on the PR        fix PRs, deploy
 ```
 
@@ -20,7 +20,7 @@ the agents do the legwork and stop at clearly marked approval gates.
 
 | Agent | Job | Tools / connectors | Output |
 |---|---|---|---|
-| **lead-scout** | Finds businesses with a visible software problem that fits the agency (outdated site, no booking system, manual processes). Scores each lead and records *why* it is a fit. | Web search, browser (read-only) | `pipeline/leads.md` |
+| **lead-scout** | Finds businesses with a visible software problem that fits the agency (outdated site, no booking system, manual processes). Scores each lead and records *why* it is a fit. | Web search, browser (read-only) | `pipeline/prospects.md` |
 | **outreach-writer** | Writes a short, specific first email per lead that names their actual problem and one concrete idea. Never generic. | Gmail **drafts only** | Gmail drafts + `pipeline/outreach-log.md` |
 | **project-planner** | Turns a client brief into a feasibility study, system analysis (users, requirements, data), architecture, estimate, and risks. | Web search, Notion/Docs (optional), FigJam diagrams | `projects/<client>/plan.md` |
 | **ux-designer** | Designs from the user's problem outward: flows first, then a small token-based design system, then screens. Explicit anti-"AI look" rules. | Figma, IconScout | Figma file + `design-system.md` |
@@ -41,20 +41,21 @@ the agents do the legwork and stop at clearly marked approval gates.
 Each agent writes a file the next one reads, so work survives between sessions
 and you can edit anything in between:
 
-`leads.md → outreach-log.md → plan.md → design-system.md + Figma → PR → Sentry triage report`
+`prospects.md → outreach-log.md → plan.md → design-system.md + Figma → PR → Sentry triage report`
 
 ## How you'd run it (once installed in a repo)
 
-- Ask in plain words: *"Use lead-scout to find 10 dental clinics in Nairobi with outdated booking."*
+- Ask in plain words: *"Use lead-scout to find 10 restaurants in Hongdae without a website."*
 - Or chain: *"Run project-planner on projects/acme/brief.md, then ux-designer on the result."*
 - Later, scheduled routines (only after you approve each): weekly lead search, daily Sentry triage.
 
 ## Decided
-- Agency: Trickshot.tech, based in South Korea.
+- Agency: Trickshot.tech, owner based in South Korea. Control center: trickshot.tech (/admin + client portal).
 - Clients: restaurants and organisations without a (professional) site. See `pipeline/icp.md`.
-- Stack: Django + PostgreSQL, React (JavaScript), React Native. Sentry everywhere.
+- Stack: Django + MySQL, React (JavaScript), React Native. VPS with Gunicorn + Nginx. Sentry everywhere.
+- Design: Figma + IconScout.
+- Files live in this repo; clients, quotations, money and project status live in /admin.
 
 ## Still open
-- Which city/area to search first.
-- Which GitHub repo these files live in.
+- Which city/area to search first, and whether to also search the market the control center already serves (it is set up for TZS and ClickPesa).
 - Outreach channel mix, given Korea's consent rules for advertising email.

@@ -4,8 +4,10 @@ Claude Code agents for running Trickshot.tech: finding clients, planning project
 designing, building, reviewing and maintaining software.
 
 - **[ARCHITECTURE.md](ARCHITECTURE.md)**: the agent roster, handoffs and approval gates.
+- **[WORKFLOW.md](WORKFLOW.md)**: the standard 9-stage workflow and where each output lives.
 - **[CLAUDE.md](CLAUDE.md)**: house rules every agent follows (stack, principles, folders).
 - **`.claude/agents/`**: one file per agent.
+- **`ops/DEPLOY_RUNBOOK.md`**: VPS deploy template (Nginx + Gunicorn).
 - **`pipeline/`**: ideal client profile and sender details used by outreach.
 
 ## Using it

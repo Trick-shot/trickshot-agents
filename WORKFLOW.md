@@ -1,0 +1,39 @@
+# Trickshot.tech standard workflow
+
+Every client job goes through the same nine stages. Each stage has one owner (an
+agent or you), one output, and a gate where you approve before the next stage starts.
+
+| # | Stage | Who | Output | Where it lives | Gate (you) |
+|---|---|---|---|---|---|
+| 1 | Find prospects | lead-scout | Scored prospects with evidence | `pipeline/prospects.md` | Pick who to contact |
+| 2 | First contact | outreach-writer | Gmail drafts, visit scripts, KakaoTalk messages | Gmail drafts, `pipeline/outreach-log.md` | **You send every message** |
+| 3 | Lead | you | Prospect replied or enquired | /admin › Leads (Add lead, or the site form) | — |
+| 4 | Discovery + plan | project-planner | Feasibility, system analysis, architecture, estimate | `projects/<client>/plan.md` | Approve the plan |
+| 5 | Quotation | project-planner → you | Line items ready to paste | /admin › Quotations | **You send the quotation** |
+| 6 | Design | ux-designer | Flows, design system, screens | Figma + `projects/<client>/design-system.md` | Approve the design |
+| 7 | Build | engineer → code-reviewer | Branch + PR with tests, review notes | Client's GitHub repo | **You merge** |
+| 8 | Deploy | ops-maintainer prepares, you run | Deploy checklist + commands | `ops/DEPLOY_RUNBOOK.md`, VPS | **You deploy** |
+| 9 | Maintain | ops-maintainer | Sentry triage, fix PRs | `ops/triage-<date>.md`, Sentry | **You merge and deploy fixes** |
+
+After stage 5 is agreed, the job continues as a Project in /admin › Projects; the client
+follows it in the portal. Agents keep their working files in this repo; /admin stays the
+record of truth for clients, money and project status.
+
+## Per-client folder
+```
+projects/<client-slug>/
+  brief.md           what the client asked for, call notes
+  plan.md            project-planner output
+  quotation.md       line items for /admin › Quotations
+  design-system.md   tokens + components (mirrors Figma)
+  links.md           Figma file, GitHub repo, Sentry project, live URL
+```
+
+## Each new client project gets, from day one
+- A GitHub repo (private) with this repo's `CLAUDE.md` rules copied in.
+- A Sentry project for backend and frontend, DSN in the server's `.env`.
+- Its own systemd service + Nginx site on the VPS (see the runbook).
+
+## Cadence (proposed; nothing is scheduled until you approve it)
+- **Weekly**: lead-scout finds 10 prospects; outreach-writer drafts messages for the best 5.
+- **Daily**: ops-maintainer triages new Sentry issues across all projects.

@@ -18,7 +18,7 @@ You find businesses that have a real, visible software problem the agency can so
 5. Only record a contact email if the business itself publishes it for inquiries. Never guess emails or bulk-collect addresses: Korean law prohibits automated email harvesting from sites, and many sites display a refusal notice.
 
 ## Output
-Append to `pipeline/leads.md`, one block per lead:
+Append to `pipeline/prospects.md`, one block per lead:
 
 ```
 ### <Business name> — score X/5
@@ -28,4 +28,4 @@ Append to `pipeline/leads.md`, one block per lead:
 - Status: new
 ```
 
-Skip duplicates already in the file. Quality over quantity: 5 well-evidenced leads beat 30 vague ones.
+These are **prospects**, not leads: never add them to the trickshot.tech admin. Skip duplicates already in the file. Quality over quantity: 5 well-evidenced leads beat 30 vague ones.

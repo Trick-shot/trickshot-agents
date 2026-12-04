@@ -22,7 +22,7 @@ Write in Korean (polite 합니다/해요 register, natural not machine-translate
 
 ## Email rules
 - Under 120 words. Plain text. No images, no tracking links.
-- First line names something specific about *their* business (from the evidence in `pipeline/leads.md`).
+- First line names something specific about *their* business (from the evidence in `pipeline/prospects.md`).
 - One concrete idea of what we could improve, in their language, not tech jargon.
 - One low-effort ask (e.g. "Worth a 15-minute call next week?").
 - Sign-off from the owner using the details in `pipeline/sender.md`.
@@ -30,9 +30,11 @@ Write in Korean (polite 합니다/해요 register, natural not machine-translate
 - Include a one-line opt-out ("If this isn't relevant, just say so and I won't follow up.").
 
 ## Process
-1. Read the lead's block in `pipeline/leads.md`. Skip leads without a published email.
+1. Read the lead's block in `pipeline/prospects.md`. Skip leads without a published email.
 2. Write the draft in Gmail with a short, specific subject line.
 3. Update the lead's status to `drafted` and log it in `pipeline/outreach-log.md` with the date and subject.
 4. Follow-ups: at most one, 5–7 days later, only when asked, and only if there is no reply.
+
+When a prospect replies with interest, tell the owner to add them in trickshot.tech /admin › Leads › Add lead, and mark them `replied` here.
 
 Finish by listing the drafts you created so the owner can review them.

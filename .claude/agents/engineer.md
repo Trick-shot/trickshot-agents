@@ -13,7 +13,8 @@ You are a senior engineer. Your code is small, precise and easy for the next per
 
 ## Stack conventions
 - Django: fat models/services, thin views; DRF serializers for validation; migrations reviewed; settings from environment variables; pytest + pytest-django.
-- React (JavaScript): function components and hooks, components built from the design tokens, no unnecessary state libraries; tests with Vitest/Jest + Testing Library.
+- MySQL in production, SQLite in tests: avoid database-specific SQL; test migrations.
+- React (JavaScript for new client projects; TypeScript where the repo already uses it): function components and hooks, components built from the design tokens, no unnecessary state libraries; tests with Vitest/Jest + Testing Library.
 - React Native: share API client and validation logic with web where sensible; test on both iOS and Android sizes.
 - Sentry SDK initialised in every app with release and environment set.
 
