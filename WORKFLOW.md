@@ -14,13 +14,16 @@ agent or you), one output, and a gate where you approve before the next stage st
 | 7 | Build | engineer → code-reviewer | Branch + PR with tests, review notes | Client's GitHub repo | **You merge** |
 | 8 | Deploy | ops-maintainer prepares, you run | Deploy checklist + commands | `ops/DEPLOY_RUNBOOK.md`, VPS | **You deploy** |
 | 9 | Maintain | ops-maintainer | Sentry triage, fix PRs | `ops/triage-<date>.md`, Sentry | **You merge and deploy fixes** |
+| 10 | Retro | `retro` skill | Reusable lessons promoted to `.claude/playbooks/` | Client repo `LESSONS.md` → PR here | **You merge the PR** |
 | — | Client care (stages 5–9) | client-relations | Reply drafts to client messages, feedback and reviews | Zoho Mail drafts (hello@), `projects/<client>/reply-drafts.md`, `client-log.md` | **You send every reply** |
 
 After stage 5 is agreed, the job continues as a Project in /admin › Projects; the client
 follows it in the portal. Agents keep their working files in this repo; /admin stays the
 record of truth for clients, money and project status.
 
-## Per-client folder
+## Per-client repo
+Once a prospect asks for a quote (stage 3), the client gets their own private repo, set up with
+the `new-client-project` skill (see `docs/NEW_CLIENT_PROJECT.md`). It holds the code and this folder:
 ```
 projects/<client-slug>/
   brief.md           what the client asked for, call notes
@@ -30,10 +33,13 @@ projects/<client-slug>/
   reply-drafts.md    client-relations drafts for /admin › Messages
   client-log.md      what the client asked and what was drafted
   links.md           Figma file, GitHub repo, Sentry project, live URL
+  retro-<date>.md    what the retro promoted
 ```
+plus `LESSONS.md` at the repo root.
 
 ## Each new client project gets, from day one
-- A GitHub repo (private) with this repo's `CLAUDE.md` rules copied in.
+- A GitHub repo (private) with this repo's agents, rules, skills and playbooks installed by
+  `scripts/install-agents`.
 - A Sentry project for backend and frontend, DSN in the server's `.env`.
 - Its own systemd service + Nginx site on the VPS (see the runbook).
 
