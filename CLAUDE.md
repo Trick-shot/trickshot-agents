@@ -22,10 +22,13 @@ website, or only an unprofessional one (see `pipeline/icp.md`).
 4. No Sentry issue is resolved/ignored and no alert rule is changed without approval.
 
 ## Default stack (confirmed by the owner, 4 Dec 2026)
-- Backend: Python + Django (Django REST Framework for APIs), **MySQL** in production (SQLite locally and in tests).
-- Web frontend: React with **TypeScript** (all new client projects and the agency's own site).
-- Mobile: React Native.
-- Deployment: the agency's **VPS**, Django under **Gunicorn** (systemd service, unix socket) behind **Nginx**, TLS by Certbot. See `ops/DEPLOY_RUNBOOK.md`.
+**Core: Django + React.** Everything else (database, mobile, hosting, extra services) is a *default*, not a rule: project-planner picks per project during system analysis and architecture, and writes down why.
+
+- Backend (core): Python + Django, Django REST Framework for APIs.
+- Database (default): MySQL, as on the agency's own site; PostgreSQL or others when the requirements favour them. SQLite locally and in tests.
+- Web frontend (core): React with **TypeScript** (all new client projects and the agency's own site).
+- Mobile (default): React Native.
+- Deployment (default): the agency's **VPS**, Django under **Gunicorn** (systemd service, unix socket) behind **Nginx**, TLS by Certbot. See `ops/DEPLOY_RUNBOOK.md`.
 - Errors and performance: **Sentry** in Django, React and React Native from day one, with release and environment set.
 - Payments: ClickPesa today (TZS/USD in /admin). A global payment method is planned; Korean clients are paid in KRW for now (method to be decided).
 - Korean market defaults: Korean + English content, mobile-first, Naver Map/Kakao Map links, KakaoTalk channel contact.
