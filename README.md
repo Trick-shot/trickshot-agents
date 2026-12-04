@@ -1,1 +1,19 @@
 # trickshot-agents
+
+Claude Code agents for running Trickshot.tech: finding clients, planning projects,
+designing, building, reviewing and maintaining software.
+
+- **[ARCHITECTURE.md](ARCHITECTURE.md)**: the agent roster, handoffs and approval gates.
+- **[CLAUDE.md](CLAUDE.md)**: house rules every agent follows (stack, principles, folders).
+- **`.claude/agents/`**: one file per agent.
+- **`pipeline/`**: ideal client profile and sender details used by outreach.
+
+## Using it
+Open this repo in Claude Code and ask in plain words, for example:
+
+- "Use lead-scout to find 10 restaurants in Hongdae without a website."
+- "Use outreach-writer to draft messages for the top 3 leads."
+- "Run project-planner on projects/acme/brief.md."
+- "Use ops-maintainer to triage Sentry for the last 24 hours."
+
+Agents never send email, merge, or deploy on their own. You approve each of those steps.
