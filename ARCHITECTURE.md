@@ -7,13 +7,13 @@ the agents do the legwork and stop at clearly marked approval gates.
 ## The pipeline
 
 ```
- FIND & WIN            PLAN                 BUILD                         RUN
- ───────────           ─────                ─────                         ───
- lead-scout ──► outreach-writer ──► project-planner ──► ux-designer ──► engineer ──► code-reviewer ──► ops-maintainer
-     │               │  [GATE 1]           │  [GATE 2]       │ [GATE 3]      │            │ [GATE 4]          │ [GATE 5]
-     ▼               ▼                     ▼                 ▼               ▼            ▼                   ▼
-  prospects.md      Gmail DRAFTS only     proposal + spec    design system   code on a    review notes     Sentry triage,
-  (scored)      (you press send)      + architecture     + screens       branch + PR  on the PR        fix PRs, deploy
+ FIND & WIN            PLAN                 BUILD                                        RUN
+ ───────────           ─────                ─────                                        ───
+ lead-scout ──► outreach-writer ──► project-planner ──► ux-designer ──► engineer ──► code-reviewer ──► user-tester ──► ops-maintainer
+     │               │  [GATE 1]           │  [GATE 2]       │ [GATE 3]      │            │ [GATE 4]          │               │ [GATE 5]
+     ▼               ▼                     ▼                 ▼               ▼            ▼                   ▼               ▼
+  prospects.md      Gmail DRAFTS only     proposal + spec    design system   code on a    review notes     persona tests,  Sentry triage,
+  (scored)      (you press send)      + architecture     + screens       branch + PR  on the PR        findings + e2e  fix PRs, deploy
 ```
 
 ## Roster
@@ -26,6 +26,7 @@ the agents do the legwork and stop at clearly marked approval gates.
 | **ux-designer** | Designs from the user's problem outward: flows first, then a small token-based design system, then screens. Explicit anti-"AI look" rules. | Figma, IconScout | Figma file + `design-system.md` |
 | **engineer** | Implements the plan and design with small, readable, tested code. Follows the house rules in `CLAUDE.md`. | Code tools, GitHub | Branch + draft PR |
 | **code-reviewer** | Reviews every PR for correctness, security, needless code, and maintainability before you see it. Read-only. | Code tools (read-only) | Review notes |
+| **user-tester** | Builds personas from the plan and simulates those users end to end in a browser (phone sizes, Korean/English, slow network, keyboard and screen reader): UX, usability, functional correctness, error handling, accessibility. Reports findings with severity and repro steps; turns passing journeys into Playwright tests. Local or staging only. | Code tools, Playwright, axe | `qa/report-<date>.md` + e2e PR |
 | **client-relations** | Reads client messages, feedback and reviews (work mailbox + Agent API) and drafts replies in the client's language. Flags scope, money and date questions for you. | Zoho Mail (hello@) **drafts only**, Agent API (read-only) | Zoho drafts + `reply-drafts.md` |
 | **ops-maintainer** | Watches Sentry, groups and prioritises errors, finds root cause, opens a fix PR with a test, and handles deploy checklists. | Sentry, GitHub | Triage report + fix PRs |
 
@@ -42,7 +43,7 @@ the agents do the legwork and stop at clearly marked approval gates.
 Each agent writes a file the next one reads, so work survives between sessions
 and you can edit anything in between:
 
-`prospects.md → outreach-log.md → plan.md → design-system.md + Figma → PR → Sentry triage report`
+`prospects.md → outreach-log.md → plan.md → design-system.md + Figma → PR → qa/report → Sentry triage report`
 
 ## How you'd run it (once installed in a repo)
 
