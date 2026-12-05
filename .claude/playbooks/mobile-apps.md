@@ -28,6 +28,21 @@
 - Give every result screen (paid, sent, verified, failed) one pattern: a symbol in a tinted
   circle, a short title, one line on what happens next, and the next step as the main button,
   because people learn it once. (learned on a rental app, 2026-12)
+- Give empty and offline screens one pattern: one icon, one sentence, one next step, because it
+  says what happened and what to do about it. (learned on a rental app, 2026-12)
+
+## Navigation and actions
+- Screens inside a tab keep the tab bar. A task that stands on its own, like paying or linking
+  an account, opens as a sheet over it, because Apple's guidelines keep the tab bar visible and
+  a sheet reads as "finish or close this". (learned on a rental app, 2026-12)
+- Confirm a step that's hard to undo (remove, withdraw, log out) with the red action anchored to
+  what was tapped, because the question then appears where the person is looking.
+  (learned on a rental app, 2026-12)
+- Before something goes to another person, show what they will see and name them on the button
+  ("Send to <name>"), because people should know who gets what before it's sent.
+  (learned on a rental app, 2026-12)
+- Don't ask for location when people already said where: open the map on the area they
+  searched, because the search already answers the question. (learned on a rental app, 2026-12)
 
 ## Sign-up and sign-in
 - Let people browse before signing up and ask for an account only when they save, message or
@@ -50,4 +65,12 @@
   blocking anyone. (learned on a rental app, 2026-12)
 - Measure where installs come from without asking anyone, with App Store Connect campaign links
   and Google Play's Install Referrer, because it also covers the people who skip the question.
+  (learned on a rental app, 2026-12)
+
+## Payments
+- Before anyone pays, show the full amount with the fee, and name the number or account on the
+  pay button ("Pay with M-Pesa"), because people should know exactly what leaves which account.
+  (learned on a rental app, 2026-12)
+- After a payment, say plainly whether money left the account, and give every payment a receipt
+  that can be shared, because an unclear result leaves people unsure whether to pay again.
   (learned on a rental app, 2026-12)
