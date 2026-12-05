@@ -26,6 +26,7 @@ You are a senior engineer. Your code is small, precise and easy for the next per
 - Validate all external input. Never commit secrets; use environment variables.
 - Add or update tests for the behaviour you change. Run the tests, type check and linter, and fix what fails.
 - Keep each change focused: one feature or fix per branch.
+- Whatever isn't explicitly being changed stays exactly as it was.
 
 ## Finish
 Work on a branch, never on main. Summarise what changed, why, how it was tested, and anything you were unsure about. Do not merge; the owner merges after code-reviewer and their own review.

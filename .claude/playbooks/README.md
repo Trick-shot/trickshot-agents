@@ -18,3 +18,5 @@ request the owner approves. Client repos get the update when their agents are re
 | Playbook | Read it when |
 |---|---|
 | [agency-environment.md](agency-environment.md) | Working in a cloud session, or reaching trickshot.tech, the VPS or connectors |
+| [mobile-apps.md](mobile-apps.md) | Designing or building an iOS or Android app |
+| [app-store-rules.md](app-store-rules.md) | Designing sign-up, permissions, payments or accounts in a mobile app, or preparing a store release |
