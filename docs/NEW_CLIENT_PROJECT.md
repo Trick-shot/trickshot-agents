@@ -7,7 +7,7 @@ the agents, and how the agents get better with every project.
 This repo (trickshot-agents) is the agency's **headquarters**: the agents, the house rules,
 and the shared **playbooks** (lessons from past projects). Every client gets **their own private
 repo**. A script copies the agents, rules and playbooks into it, so when you open that repo in
-Claude Code, the planner, designer, engineer, reviewer, ops and client-relations agents are all
+Claude Code, the planner, designer, engineer, reviewer, user tester, ops and client-relations agents are all
 there and already know how the agency works. While they work, they write down lessons. At the
 end, the good lessons travel back to headquarters through a pull request you approve, and from
 there into every other client repo.
@@ -49,7 +49,7 @@ The client repo now has:
 CLAUDE.md                 project rules (imports the agency rules)
 LESSONS.md                what this project learns
 projects/cafe-haneul/     brief, links, client log (plan, quotation, design come later)
-.claude/agents/           the six project agents
+.claude/agents/           the seven project agents
 .claude/skills/           lesson, retro
 .claude/playbooks/        shared lessons from past projects
 .claude/AGENCY.md         house rules (a copy; edit them in trickshot-agents)
@@ -64,6 +64,7 @@ Ask in plain words. Each step stops at your approval gate.
 | "Use ux-designer on the plan" | Flows, design system, Figma screens | Design |
 | "Use engineer to build the menu page" | Branch + draft PR with tests | — |
 | "Use code-reviewer on the PR" | Review notes | **You merge** |
+| "Use user-tester on the booking flow" | Personas, findings report, e2e tests PR | What gets fixed before the demo |
 | "Use ops-maintainer to prepare the deploy" | Checklist + exact commands | **You run the deploy** |
 | "Use client-relations to draft replies to Cafe Haneul" | Drafts in hello@ | **You send** |
 | "Use ops-maintainer to triage Sentry" | Triage report, fix PRs | **You merge** |

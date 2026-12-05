@@ -1,6 +1,6 @@
 # Trickshot.tech standard workflow
 
-Every client job goes through the same nine stages. Each stage has one owner (an
+Every client job goes through the same stages. Each stage has one owner (an
 agent or you), one output, and a gate where you approve before the next stage starts.
 
 | # | Stage | Who | Output | Where it lives | Gate (you) |
@@ -12,10 +12,14 @@ agent or you), one output, and a gate where you approve before the next stage st
 | 5 | Quotation | project-planner → you | Line items ready to paste | /admin › Quotations | **You send the quotation** |
 | 6 | Design | ux-designer | Flows, design system, screens | Figma + `projects/<client>/design-system.md` | Approve the design |
 | 7 | Build | engineer → code-reviewer | Branch + PR with tests, review notes | Client's GitHub repo | **You merge** |
-| 8 | Deploy | ops-maintainer prepares, you run | Deploy checklist + commands | `ops/DEPLOY_RUNBOOK.md`, VPS | **You deploy** |
-| 9 | Maintain | ops-maintainer | Sentry triage, fix PRs | `ops/triage-<date>.md`, Sentry | **You merge and deploy fixes** |
-| 10 | Retro | `retro` skill | Reusable lessons promoted to `.claude/playbooks/` | Client repo `LESSONS.md` → PR here | **You merge the PR** |
-| — | Client care (stages 5–9) | client-relations | Reply drafts to client messages, feedback and reviews | Zoho Mail drafts (hello@), `projects/<client>/reply-drafts.md`, `client-log.md` | **You send every reply** |
+| 8 | Test as users | user-tester | Personas, journey runs, findings with severity and repro steps; Playwright e2e tests | `projects/<client>/qa/`, e2e PR | Decide what to fix before the demo or deploy |
+| 9 | Deploy | ops-maintainer prepares, you run | Deploy checklist + commands | `ops/DEPLOY_RUNBOOK.md`, VPS | **You deploy** |
+| 10 | Maintain | ops-maintainer | Sentry triage, fix PRs | `ops/triage-<date>.md`, Sentry | **You merge and deploy fixes** |
+| 11 | Retro | `retro` skill | Reusable lessons promoted to `.claude/playbooks/` | Client repo `LESSONS.md` → PR here | **You merge the PR** |
+| — | Client care (stages 5–10) | client-relations | Reply drafts to client messages, feedback and reviews | Zoho Mail drafts (hello@), `projects/<client>/reply-drafts.md`, `client-log.md` | **You send every reply** |
+
+S1/S2 findings from stage 8 go back to the engineer (stage 7) and are re-tested before
+stage 9. Run user-tester again at each milestone and before every weekly demo.
 
 After stage 5 is agreed, the job continues as a Project in /admin › Projects; the client
 follows it in the portal. Agents keep their working files in this repo; /admin stays the
@@ -32,6 +36,7 @@ projects/<client-slug>/
   design-system.md   tokens + components (mirrors Figma)
   reply-drafts.md    client-relations drafts for /admin › Messages
   client-log.md      what the client asked and what was drafted
+  qa/                user-tester personas, charter, reports and screenshots
   links.md           Figma file, GitHub repo, Sentry project, live URL
   retro-<date>.md    what the retro promoted
 ```
