@@ -230,6 +230,8 @@ written down:
   - Content must stay readable and reachable without the animation.
   - Serious products (health, finance, government) get restraint: the signature becomes
     craft and clarity, not spectacle.
+- For websites, read `.claude/playbooks/standout-websites.md` first. The best signature is often
+  a useful interactive tool (configurator, visualiser, before/after) that ends in a lead action.
 - Prototype the signature early: a Figma Smart Animate prototype or a quick coded spike, with
   a GIF or video in the presentation.
 

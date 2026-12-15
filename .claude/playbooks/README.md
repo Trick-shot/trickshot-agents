@@ -18,3 +18,4 @@ request the owner approves. Client repos get the update when their agents are re
 | Playbook | Read it when |
 |---|---|
 | [agency-environment.md](agency-environment.md) | Working in a cloud session, or reaching trickshot.tech, the VPS or connectors |
+| [standout-websites.md](standout-websites.md) | Designing or building a marketing site that should feel premium: interactive tools, scroll motion, what to avoid |
