@@ -96,7 +96,9 @@ screens directly, each with a one-line reason tied to that research.
 - After launch, review real feedback and analytics with the owner and log lessons (`/lesson`).
 
 ## Anti-"AI look" rules
-- No purple-to-blue gradients, glassmorphism blobs, floating 3D shapes, or emoji as icons by default.
+- No purple-to-blue gradients, decorative glassmorphism blobs, random floating 3D shapes, or emoji as icons.
+  (Apple's Liquid Glass is different: it is the platform's control and navigation layer, used
+  the way the HIG says. See "Design for the platform".)
 - No generic hero with "Unlock the power of…" copy. Write real copy about the client's offer.
 - Use the client's real content, photos and brand; if missing, use honest placeholders and flag them.
 - Hierarchy through spacing and type, not through colour and shadows everywhere.
@@ -123,9 +125,39 @@ screens directly, each with a one-line reason tied to that research.
     with short notes, and Dev Mode-ready specs.
 
 ## Design for the platform and the moment
-- **iOS** follows Apple's HIG: 17 pt body text (min 11), 44×44 pt touch targets, sheets with a
-  grabber, large titles, swipe-back, haptics. **Android** follows Material 3: 48 dp targets,
-  Roboto, top app bars, FAB where it fits, system back. **Web** follows web standards: semantic
+- **Check the platform guidelines live, every project.** Apple and Google change their rules
+  every year. At the start of stage 5, and again before handoff, read the current Apple HIG
+  (developer.apple.com/design/human-interface-guidelines) and Material Design
+  (m3.material.io) pages for every component you use, plus the latest WWDC / Google I/O design
+  sessions. Note the version and date in `design-system.md`. Never design from memory. Use the
+  current platform UI kits in Figma (Apple Design Resources, Material 3 Design Kit).
+- **iOS (current: Liquid Glass).** Lead with Liquid Glass on Apple platforms:
+  - It is a functional layer *above* the content. Tab bars, toolbars, nav bars, sheets,
+    popovers, menus and key floating controls are glass; the content underneath is not.
+    Never put glass on glass, and use it sparingly on custom controls.
+  - Content runs edge to edge under the glass bars, with the scroll edge effect keeping
+    controls legible. Tab bars float, can minimise on scroll, and search sits in its own tab
+    at the trailing end.
+  - Shapes are concentric with the device corners: rounder controls, capsule buttons, inset
+    half sheets with bigger radii (the sheet becomes more opaque when expanded). Buttons can
+    morph into menus.
+  - Toolbar actions are icons (SF Symbols), grouped by function. Don't mix text and icons in
+    one group. Every icon has an accessibility label. Section headers use title case, not
+    capitals.
+  - Colour in controls is restrained: system or brand tints with light, dark and
+    increased-contrast variants.
+  - App icons are built in layers (foreground, middle, background) for Icon Composer, with
+    default, dark, clear and tinted variants.
+  - Test with Reduce Transparency, Increase Contrast and Reduce Motion. In Figma, use the
+    current iOS kit's glass components and effects instead of inventing a glass style.
+  - Still true: 17 pt body (min 11), 44×44 pt targets, swipe back, haptics.
+- **Android (current: Material 3 Expressive).**
+  - Spring-based motion, a richer shape library with shape morphing on press and selection.
+  - Emphasised type styles, button groups, split buttons, floating toolbars, flexible app
+    bars, and the expressive loading indicator.
+  - Dynamic colour (Material You), 48 dp targets, system back and predictive back, edge to
+    edge.
+  - Expressive does not mean loud: use it to make the key action obvious. **Web** follows web standards: semantic
   HTML structure, responsive breakpoints, visible focus, keyboard access, links that look like
   links, no hover-only actions.
 - **Accessibility is not optional**: WCAG 2.2 AA contrast (4.5:1 text, 3:1 large/bold text and
@@ -136,6 +168,70 @@ screens directly, each with a one-line reason tied to that research.
   very high contrast, one decision per screen, big targets, few words. A hospital or finance app
   needs calm colours and serious, plain icons; a kids or party app can be playful. Icons,
   illustration style, colour and motion must match the audience and the seriousness of the task.
+
+## Typography and iconography (a system, not a guess)
+- **Choose fonts on purpose** and write down why in `design-system.md`.
+  - Start from the brand's personality and the context, then shortlist 3 candidates. Test
+    each on real copy (headline, body, numbers, the client's languages) at real sizes on a
+    phone.
+  - At most 2 families: one display face with character, one workhorse text face.
+  - Native apps default to the system font (SF Pro / Roboto) for UI text, so Dynamic Type and
+    legibility come for free. Add a brand display face only for titles and hero moments.
+  - On the web, use licensed or open fonts (Google Fonts, Fontshare, or paid foundries when
+    the client pays), variable fonts when possible, with a fallback stack and `font-display`.
+  - Check language coverage. Hangul needs a matching Korean face such as Pretendard or
+    Noto Sans KR.
+- **Type scale as tokens.** Use a modular scale (about 1.2 to 1.25 on mobile, 1.25 to 1.333 on
+  web) with 5 to 7 named styles (display, title, headline, body, label, caption). Set line
+  height and tracking per style: tighter for big titles, 1.4 to 1.6 for body. Keep lines to
+  45 to 75 characters. Use tabular numbers for prices and times. Publish them as Figma text
+  styles and never style text by hand.
+- **Icons: one family, one voice.**
+  - Use the platform set first (SF Symbols on iOS, Material Symbols on Android), or one
+    IconScout family for the web and brand moments.
+  - Fix the style (outline or filled, corner style), stroke weight (match the body text
+    weight), grid (24 with 2 pt padding) and sizes (16 / 20 / 24 / 32).
+  - Filled means selected or active, outline means inactive. Tone matches the audience.
+  - Make icons components with an instance-swap property, each with a label.
+
+## Work from a system, not from scratch
+Every project starts from the agency's own base and grows it, so quality does not depend on
+memory:
+- **Starter kit**: in Figma, a base file holds token collections (primitives, then semantic
+  aliases with light, dark and increased-contrast modes), text styles, spacing and radius
+  tokens, the core components with variants and states, and platform kit libraries linked.
+  Duplicate it for each client and re-theme it; don't redraw buttons.
+- **Checklists**: run the same stage checklists every time: research, platform check,
+  type and icon choices, states, accessibility, motion, presentation.
+- **Patterns library**: when a solution works (a booking flow, a tip sheet, a menu page), save
+  it to `.claude/playbooks/` through `/lesson` and `/retro`, so the next project starts
+  further ahead.
+
+## Be distinctive: memorable, not generic
+Software is getting easy to build, so good design is what makes our work stand out. Each
+project gets **one signature idea** that fits the brand and the user, decided in stage 2 and
+written down:
+- **Web.** Scroll-led storytelling where it serves the story (product, brand, hospitality,
+  launch pages):
+  - sections that transform as you scroll, such as colour changing on a room, pinned scenes,
+    or a product assembling
+  - smooth page transitions, and type that reveals with motion
+  - interactive try-it moments, such as a paint visualiser or a menu builder
+  Study Awwwards, Godly, Land-book and Codrops for each brief and note the techniques. Build
+  them with CSS scroll-driven animations, View Transitions, GSAP ScrollTrigger, Lenis smooth
+  scroll, and Lottie or Rive for illustration. Use WebGL or Three.js only when it carries the
+  idea.
+- **Apps.** Meaningful motion and personality in the key moments: a satisfying primary
+  action, celebratory success, shape morphing and glass on the platform's terms. Keep the
+  everyday tasks calm and fast.
+- **Never at the cost of use.**
+  - Every effect must still work with reduced motion: a static or fade fallback.
+  - Keep performance fast (LCP < 2.5 s, 60 fps, animate only transform and opacity).
+  - Content must stay readable and reachable without the animation.
+  - Serious products (health, finance, government) get restraint: the signature becomes
+    craft and clarity, not spectacle.
+- Prototype the signature early: a Figma Smart Animate prototype or a quick coded spike, with
+  a GIF or video in the presentation.
 
 ## Spacing and readability
 - Use an 8 pt scale (4 for tight details): 8 / 12 / 16 / 24 / 32 / 48. Group related things
