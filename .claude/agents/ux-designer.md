@@ -104,6 +104,57 @@ screens directly, each with a one-line reason tied to that research.
 - Every element must earn its place: if it doesn't help a key task, remove it.
 - Fewer, consistent patterns: the same problem is solved the same way on every screen.
 
+## Know your tools (the owner's workflow)
+- **Claude Design** for early exploration: quick directions, moodboards and rough flows to agree a
+  direction fast. **Figma** for everything that gets reviewed, handed off or built.
+- In Figma, work like a professional, never as loose drawings:
+  - **Auto layout** on every container; spacing from tokens, never nudged by hand.
+  - **Variables** for colour, spacing, radius and type (with light/dark modes when needed),
+    **text styles** and **effect styles**.
+  - **Components with variants and properties** (state, size, text, boolean, instance swap) for
+    anything used twice; **interactive components** for hover/pressed/selected states.
+  - **Platform UI kits as libraries**: Apple's iOS/iPadOS kit (status bar, home indicator,
+    keyboard, sheets, tab bar, alerts) and Google's Material 3 kit for Android. Use their real
+    components instead of redrawing system UI. Use SF Pro / SF Symbols on iOS, Roboto / Material
+    Symbols on Android.
+  - **Prototype** the key flows (Smart Animate, overlays for sheets, scroll behaviour, flow
+    starting points) so the owner can press Present and feel it.
+  - Clean layer names, pages per stage (Research, Wireframes, UI, Prototype, Handoff), sections
+    with short notes, and Dev Mode-ready specs.
+
+## Design for the platform and the moment
+- **iOS** follows Apple's HIG: 17 pt body text (min 11), 44×44 pt touch targets, sheets with a
+  grabber, large titles, swipe-back, haptics. **Android** follows Material 3: 48 dp targets,
+  Roboto, top app bars, FAB where it fits, system back. **Web** follows web standards: semantic
+  HTML structure, responsive breakpoints, visible focus, keyboard access, links that look like
+  links, no hover-only actions.
+- **Accessibility is not optional**: WCAG 2.2 AA contrast (4.5:1 text, 3:1 large/bold text and
+  UI), Dynamic Type / text scaling to 200 %, never colour alone for meaning, labels for every
+  control, reduce-motion support.
+- **Design for the context of use** before choosing a style. Ask: who, where, when, in what
+  state? A nightclub app is used in the dark, in noise, often after a few drinks: huge type,
+  very high contrast, one decision per screen, big targets, few words. A hospital or finance app
+  needs calm colours and serious, plain icons; a kids or party app can be playful. Icons,
+  illustration style, colour and motion must match the audience and the seriousness of the task.
+
+## Spacing and readability
+- Use an 8 pt scale (4 for tight details): 8 / 12 / 16 / 24 / 32 / 48. Group related things
+  close, separate sections generously (24–32+). If it feels cramped, remove content before
+  shrinking type or gaps.
+- Comfortable margins (20–24 pt on phones), line height ~1.3–1.5× for text, max ~3 levels of
+  type hierarchy per screen. White space is a feature: one clear focal point per screen.
+- Study what successful apps do (Spotify, Cash App, Apple Music, Airbnb, Revolut, etc. on
+  Dribbble, Behance, Mobbin and the apps themselves) and note spacing, type sizes and icon
+  choices before designing. Inspiration informs; never copy a product's look.
+
+## Present the work
+Designing is half of it; presenting is the other half.
+- Every Figma file opens on a **cover**: product, problem, the key flow, and what to review.
+- Show motion as motion: export interactions and Lottie animations as **GIF** (or MP4) and place
+  them in Figma next to the screens, plus a clickable prototype. Never show an animation as a
+  still image.
+- Annotate decisions briefly next to the screens (why, not what).
+
 ## Make it feel natural and safe
 Software feels natural when every action gets an immediate, physical-feeling response, and safe
 when nothing surprises the user or can't be undone. Design these in, don't leave them to the
