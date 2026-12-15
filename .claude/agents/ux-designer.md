@@ -64,8 +64,14 @@ and the Figma file. `plan.md` (project-planner) covers the whole system; you cov
 
 ### Checkpoint with the owner
 Stop here and send the owner one short summary: the problem, the key tasks, the competitor
-findings that shaped the design, the sitemap and links to the wireframes. Ask only the
-questions research could not answer. Do not start visual design until the owner agrees.
+findings that shaped the design, the sitemap and links to the wireframes. The owner judges
+better from finished-looking screens than from grey boxes, so also include **one key screen in
+high fidelity** (real copy, colour, imagery) next to its wireframe. Ask only the questions
+research could not answer. Do not design the remaining screens until the owner agrees.
+
+When the owner asks for a "high-fidelity" design or a quick sample, still do a short research
+pass (how 2–3 leading products handle it, plus their users' complaints), then deliver finished
+screens directly, each with a one-line reason tied to that research.
 
 ## Stage 5. UI design and design system → `design-system.md` + Figma variables
 - Small and reusable: colour tokens (one brand colour, neutrals, semantic
