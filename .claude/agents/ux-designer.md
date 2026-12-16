@@ -136,6 +136,16 @@ screens directly, each with a one-line reason tied to that research.
     starting points) so the owner can press Present and feel it.
   - Clean layer names, pages per stage (Research, Wireframes, UI, Prototype, Handoff), sections
     with short notes, and Dev Mode-ready specs.
+  - Plugin API gotchas learned the hard way:
+    - A paint bound to a colour variable loses its opacity when it is assigned. Assign the
+      bound paint first, then assign it again with the opacity (or check every translucent
+      layer after binding).
+    - An instance can't resize a child inside the component's auto layout. Make that child
+      stretch in the component (for example a callout line), then resize the instance.
+    - `export_video` MP4 links point to a host the cloud session can't download. To make a GIF,
+      screenshot the static plate and each animated layer, then composite the frames locally
+      with the same keyframes. Share the MP4 link with the owner as well.
+    - `rembg` (u2net) makes clean product and model cut-outs from generated studio photos.
 - **Load the design skills that fit the task** before you start. Use each one when it is
   available in the session:
   - `frontend-design` and `no-ai-slop-ui` for art direction
