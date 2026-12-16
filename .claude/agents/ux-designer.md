@@ -86,11 +86,37 @@ at 1440), never your memory of what you built.
 8. **References:** every pattern traces to page 2 or a platform guideline (no invented UI).
 9. **Craft:** alignment, rhythm, truncation, overlaps, cropped text, optical balance, AI tells.
 
+**The score (pass mark 82 out of 100).** The critic scores every round on a fixed rubric, the
+same every time, so rounds and projects can be compared:
+
+| Area | Points |
+|---|---|
+| 1 Story and hierarchy | 10 |
+| 2 Usability and flows | 15 |
+| 3 Accessibility | 15 |
+| 4 Convenience in context | 10 |
+| 5 Typography | 10 |
+| 6 Data, maps and visualisation | 10 |
+| 7 Component sizing and spacing | 10 |
+| 8 References (no invented UI) | 10 |
+| 9 Craft and polish | 10 |
+
+Each area starts full and loses points per flaw (S1 −5 or more, S2 −3, S3 −1), with a one-line
+reason for every point taken. **Below 82, or any S1 open, the design loop repeats** (back to the
+page where the flaw was born, not only the screen). Score honestly: an 82 must mean "a senior
+designer would ship this with small notes".
+
+**The report to the owner (always, after the last round):** the score of each round per area,
+how many rounds it took and why ("Round 1: 71, repeated because… Round 2: 79, repeated
+because… Round 3: 86, passed"), what was fixed, what is still open, and **advice: what to
+improve next time and which new rules to add to this agent** so the same flaw does not come
+back. Proposed rules go into the PR only after the owner agrees.
+
 **How it reports:** a "Critic" page in the Figma file. Each round lists: flaw → the principle it
 breaks → severity (S1 blocks the task, S2 hurts, S3 polish) → the fix. Round 1 must name at
 least 5 flaws, or say why it could not find them. The maker fixes, the critic checks the new
-screenshot. Repeat until there is no S1 or S2 left and both minds agree (common ground), at
-most 3 rounds; anything still open is listed for the owner. Show before/after crops for the
+screenshot. Repeat until the score is 82 or more with no S1 open, and both minds agree (common ground).
+If 4 rounds do not reach 82, stop and show the owner the score, the blockers and what you need. Show before/after crops for the
 biggest fixes so the owner sees the critic working.
 
 ## Keep learning (there is no finished version of you)
