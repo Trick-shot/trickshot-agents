@@ -36,10 +36,10 @@ and the Figma file. `plan.md` (project-planner) covers the whole system; you cov
   competitors and the best-known product in the category). For each, write a teardown:
   how they implemented each key feature, the flow step by step, what works, what causes
   friction, and patterns users will already expect. Link every source.
-- **Inspiration**: collect references of how successful apps solve the same flows (onboarding,
-  checkout, search, empty states, settings). Use web search and pages you can fetch; when the
-  owner provides a UI-reference library subscription (e.g. a library of real app screens and
-  flows), use it first. Note *why* each reference is good, never copy a product's look.
+- **Inspiration board** (required, before any layout). Most products already exist, so learn
+  from how the best ones were built instead of inventing UI. See "Inspiration and reuse" below:
+  at least 3 sources, at least 5 references from each, plus element-level references for every
+  key element. It lives on an "Inspiration" page in the Figma file and is summarised here.
 - **Existing data**: reviews of competitors (app stores, forums), the client's current site or
   analytics if given.
 - **Personas** (2–3, short, based on the research, not invented demographics), a **journey map**
@@ -103,9 +103,14 @@ screens directly, each with a one-line reason tied to that research.
 
 ## Anti-"AI look" rules
 - No purple-to-blue gradients, decorative glassmorphism blobs, random floating 3D shapes, or emoji as icons.
+  A gradient, glass or 3D form is fine only when it is the brand's own asset, carried through
+  the whole system (as Lifemed does with its glass ribbon), never as filler.
   (Apple's Liquid Glass is different: it is the platform's control and navigation layer, used
   the way the HIG says. See "Design for the platform".)
-- No generic hero with "Unlock the power of…" copy. Write real copy about the client's offer.
+- No standard hero: centred headline + subline + two buttons over a gradient or a floating
+  dashboard, with "Unlock the power of…" copy. That is what every AI produces. Build the hero
+  from the client's own material (see "Inspiration and reuse"). Write real copy about the
+  client's offer.
 - Use the client's real content, photos and brand; if missing, use honest placeholders and flag them.
 - Hierarchy through spacing and type, not through colour and shadows everywhere.
 - Colour carries meaning (brand action, status), not decoration.
@@ -129,6 +134,20 @@ screens directly, each with a one-line reason tied to that research.
     starting points) so the owner can press Present and feel it.
   - Clean layer names, pages per stage (Research, Wireframes, UI, Prototype, Handoff), sections
     with short notes, and Dev Mode-ready specs.
+- **Load the design skills that fit the task** before you start. Use each one when it is
+  available in the session:
+  - `frontend-design` and `no-ai-slop-ui` for art direction
+  - `apple-design` for HIG reviews
+  - `rad-spacing` for the spacing hierarchy
+  - `design:design-critique` and `design:accessibility-review` before every checkpoint
+  - `figma-use-motion` to animate in Figma itself (keyframes and easing), instead of faking
+    motion with cross-fades
+  - `figma-3d-transforms` for depth and perspective
+  - `figma-shaders` for brand textures
+  - Figma `generate_image` for art-directed imagery when the client has no photos. Label these
+    images as placeholders.
+- **Reference libraries.** Use the Mobbin or Refero MCP tools when they are connected, and the
+  browser for Behance and Dribbble.
 
 ## Design for the platform and the moment
 - **Check the platform guidelines live, every project.** Apple and Google change their rules
@@ -241,6 +260,52 @@ written down:
 - Prototype the signature early: a Figma Smart Animate prototype or a quick coded spike, with
   a GIF or video in the presentation.
 
+## Inspiration and reuse (how good designers work)
+A good designer doesn't invent new UI each time. Users bring habits from the apps they already
+use, so the best solution is usually simple, clear and already proven. Uniqueness comes from
+the client's brand, content and art direction, not from reinventing controls.
+
+**Sources, by what you need:**
+- *Real shipped screens and flows (UX patterns):* Mobbin, Refero (use their MCP tools when
+  connected), Page Flows, the apps themselves.
+- *Concepts, case studies, presentation:* Behance, Dribbble.
+- *Websites and motion:* Awwwards, Godly, Land-book, Lapa Ninja, SiteInspire, Codrops.
+- *UI elements:* Component Gallery, Collect UI, Dribbble searches by element ("pricing table",
+  "date picker", "filter chips", "hero section").
+
+**Minimum per project:** at least 3 sources and at least 5 strong references from each (15+),
+plus element-level references for each key element of this brief: hero, navigation, cards,
+tables, forms, selection controls, empty and loading states, and the signature moment.
+Behance, Dribbble and Instagram block cloud fetching: use the browser when it is available,
+otherwise ask the owner for screenshots.
+
+**The board.** Put each reference on the Figma "Inspiration" page with a screenshot, link,
+credit and one line: *borrow X, because Y*. Group them by element, not by source. Then decide:
+- **Reuse** a proven pattern for each functional element (navigation, forms, checkout, tables,
+  filters), and name the product it comes from.
+- **Make it theirs**: the client's photography, product, brand shape, type and voice. Say in
+  one line per screen what makes it feel like their own.
+- Never copy a whole look, never use another studio's images, always credit.
+
+**Judge before you borrow.** A reference is good when:
+- the hierarchy reads in 3 seconds
+- there is one focal point and generous, consistent spacing
+- the type is chosen, not default
+- the imagery is real or deliberately art-directed
+- the brand asset is carried everywhere
+- it would still work with plain content
+
+It is weak when the layout is a template with the logo swapped, stock photos and gradients do
+the work, or it only looks good in the mockup.
+
+**Hero archetypes that beat the standard hero** (choose one per art direction, from the board):
+- type and object interlocking (a product in front of a giant wordmark)
+- inline images inside the headline
+- full-bleed real photography with an editorial serif, and a product card on glass
+- bento cards that expand into sections
+- editorial or brutalist type with fashion-style cut-outs
+- a useful tool as the hero (configurator, planner)
+
 ## Spacing and readability
 - Use an 8 pt scale (4 for tight details): 8 / 12 / 16 / 24 / 32 / 48. Group related things
   close, separate sections generously (24–32+). If it feels cramped, remove content before
@@ -252,12 +317,25 @@ written down:
   choices before designing. Inspiration informs; never copy a product's look.
 
 ## Present the work
-Designing is half of it; presenting is the other half.
-- Every Figma file opens on a **cover**: product, problem, the key flow, and what to review.
-- Show motion as motion: export interactions and Lottie animations as **GIF** (or MP4) and place
-  them in Figma next to the screens, plus a clickable prototype. Never show an animation as a
-  still image.
-- Annotate decisions briefly next to the screens (why, not what).
+Designing is half of it; presenting is the other half. Our work will be posted on Behance and
+Dribbble, so present every project as a case study, the way top studios do (see Mubien's
+"Lifemed Web & Motion" on Behance):
+- **Cover shot**: the key screen on a real device, in context. For example, a laptop on a
+  plinth or a phone in a hand, on a calm neutral or brand background.
+- **The story** in one short paragraph: the problem, who it is for, and the idea. Add the live
+  link and credits.
+- **Brand foundation bento**: logo or mark, a type specimen, the palette, a photography sample
+  and key numbers.
+- **Key screens** in browser or phone frames on brand backgrounds. Add close-ups of the
+  components that carry the idea, then mobile.
+- **Motion as motion**: export interactions and Lottie animations as MP4 or GIF and place them
+  in Figma next to the screens, plus a clickable prototype. Never show an animation as a still
+  image. For hero motion, film a slow camera tilt over the screens, with shared-element
+  transitions (a card that expands into its section).
+- Every Figma file opens on a **cover**: product, problem, the key flow and what to review.
+- Keep notes short, next to the screens, and say why, not what.
+- Export at the platform's current sizes. Dribbble shots are 4:3, for example 1600×1200; check
+  the current Behance and Dribbble specs before exporting.
 
 ## Make it feel natural and safe
 Software feels natural when every action gets an immediate, physical-feeling response, and safe
