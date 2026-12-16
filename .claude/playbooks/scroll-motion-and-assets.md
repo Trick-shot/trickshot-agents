@@ -50,3 +50,36 @@ exploded views, relit photos, short clips). The designer designs and films; the 
   accepted once in the Weave app. (learned 2026-12)
 - AI people and products are placeholders until the client's real photos or a shoot exist;
   label them so in the presentation.
+
+## Story motion and presentation (learned on the ARCLAYER round, 2026-12)
+- The owner rejects "jump" transitions. A scroll story runs as one take: person, then garment,
+  then layers. A zoom-through (zoom into the chest with blur, crossfade, zoom out on the
+  product alone) is the free way to do it; a real morph needs AI video (Kling first and last
+  frame in Weave).
+- Splitting a 3D render into layers: rembg for the outer mask, GrabCut seeded by a box per
+  layer, keep the largest component, inpaint the floor under it. While layers slide, clip each
+  inner layer row by row behind the outer layer's edge, or it shows through mid-motion.
+- Day/night from two different photos: never crossfade them (two people double-expose). Use a
+  narrow moving wipe with a bright edge line, like a light sweeping the street.
+- Weather effects on cards: mask the rain, wind or snow so it is strong around the card and
+  faint over the text, or the copy stops being readable.
+- Device mockups: find the screen as the largest bright region in the mockup PNG, fit a quad
+  to its edges, warp the screen with a perspective transform, and paste through that mask so
+  the device's own Dynamic Island and reflections stay on top. When one phone covers another,
+  measure the hidden corner by extending the visible edges; detection alone fails there. Lower
+  the brightness threshold for screens with a shading gradient.
+
+## Toolkit (prices checked 16 Dec 2026)
+| Job | Tool | Cost |
+|---|---|---|
+| Design, kits, AI images | Figma | owned |
+| Icons, 3D, Lottie, static mockups | IconScout | owned |
+| Motion graphics | Jitter Pro | $15 per editor a month |
+| AI video clips | Figma Weave Starter | $24 a month yearly, about 122 Kling clips |
+| References | Mobbin Pro (with MCP) | $10 a month yearly |
+| Animated device mockups | Rotato Standard (Mac) | $89 once |
+| Interactive 3D for the web | Spline Pro | $25 a seat a month yearly |
+| Photo to 3D model | Meshy Pro or Tripo Pro | about $20 a month |
+| Live app animation | Rive Cadet | $9 a seat a month |
+| Renders, exploded views | Blender | free |
+Minimum paid set: Jitter Pro and Weave Starter. Check prices again before recommending a buy.

@@ -20,4 +20,4 @@ request the owner approves. Client repos get the update when their agents are re
 | [agency-environment.md](agency-environment.md) | Working in a cloud session, or reaching trickshot.tech, the VPS or connectors |
 | [standout-websites.md](standout-websites.md) | Designing or building a marketing site that should feel premium: interactive tools, scroll motion, what to avoid |
 | [anti-slop.md](anti-slop.md) | Designing, building or reviewing any UI: the "never" and "always" lists from the most-starred anti-AI-slop skills |
-| [scroll-motion-and-assets.md](scroll-motion-and-assets.md) | Designing a scroll-driven page (pinned scenes, image sequences, relights) or making 3D layers, exploded views and short clips |
+| [scroll-motion-and-assets.md](scroll-motion-and-assets.md) | Designing a scroll-driven page (pinned scenes, image sequences, relights), making 3D layers, exploded views and short clips, presenting work in device mockups, or picking a paid motion or 3D tool |

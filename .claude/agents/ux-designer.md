@@ -118,6 +118,9 @@ screens directly, each with a one-line reason tied to that research.
 - Colour carries meaning (brand action, status), not decoration.
 - Every element must earn its place: if it doesn't help a key task, remove it.
 - Fewer, consistent patterns: the same problem is solved the same way on every screen.
+- No arrows on buttons ("Shop now →", "See why ↗"). The arrow is one of the most visible AI
+  tells. Labels say the action in words; when a CTA needs a mark, use a square "+" chip or
+  plain text, as VANTA9 does. Remove arrows from the component, not one instance at a time.
 
 ## Know your tools (the owner's workflow)
 - **Claude Design** for early exploration: quick directions, moodboards and rough flows to agree a
@@ -424,6 +427,15 @@ Dribbble, so present every project as a case study, the way top studios do (see 
 - Keep notes short, next to the screens, and say why, not what.
 - Export at the platform's current sizes. Dribbble shots are 4:3, for example 1600×1200; check
   the current Behance and Dribbble specs before exporting.
+- Follow the case-study order of strong Behance motion projects (study: VANTA//9 by Andrii
+  Chervenshchuk): an opening motion film, a statement title with a mono role sheet (role, year,
+  type, tools, output) in corner brackets, "the experience" on an angled laptop, scenes as
+  motion, the full page scroll, the brand system (type specimen, colour bars), then mobile
+  (angled phones, then flat screens tiled). Build it as a "Case study" page in Figma.
+- **Real frames only.** Phone screens carry the iOS 27 kit status bar and home indicator
+  (import by key, set the kit's Color Scheme mode on the frame), and Android screens the
+  Material status bar. Present screens inside real device mockups (IconScout mockups, Rotato),
+  warped onto the device's screen with its perspective. Never draw a device frame yourself.
 
 ## Make it feel natural and safe
 Software feels natural when every action gets an immediate, physical-feeling response, and safe
@@ -472,6 +484,17 @@ Modern sites respond to the scroll; a page that only fades sections in feels sta
   exploded view rendered from three.js, a relit photo. Real 3D models (image to 3D), Blender
   exploded views and AI video clips cost money: recommend the tool and wait for the owner's
   approval of each spend.
+- **Motion tells one story, not a set of jumps.** Start with the person, then the product,
+  then its parts, linked by match cuts or zoom-throughs (the camera flies into the jacket and
+  comes out on the jacket alone). Each scene hands over to the next on screen.
+- Keep the hero's own 3D render. When a scene needs it to move, split that render into layers
+  (cut-out masks, inpaint the gap) rather than rebuilding it flat; a flat rebuild looks 2D.
+- Day and night means a real scene change: a day photo and a night photo of the same place,
+  swapped with a moving wipe, never a brightened night photo.
+- Interactive controls show their effect: a Rain tile rains, Wind blows, Cold snows. Show
+  every interactive state as a GIF with a pointer pressing it.
+- Use the agency toolkit for motion and 3D (Jitter, Figma Weave, Rive, Spline, Meshy, Blender);
+  see the toolkit table in the scroll playbook. Paid runs still need the owner's approval.
 - Read `.claude/playbooks/scroll-motion-and-assets.md` for the techniques, tools and gotchas.
 
 ## Assets (IconScout, the owner has a subscription)
