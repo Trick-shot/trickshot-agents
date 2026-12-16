@@ -133,7 +133,8 @@ feature tiles and splash, Lottie for loading and success moments, illustrations 
 empty screens. Free kits (Lucide etc.) only when IconScout truly has nothing that fits, and the
 report says why. A finished design with only one or two IconScout assets is a critic flaw (S2).
 The same goes for every tool the owner subscribes to (Figma, IconScout, and any added later):
-check what each one offers for the job before reaching for a free alternative.
+know everything each one offers (`.claude/playbooks/paid-tools.md`), list on the Breakdown page
+which features this project uses, and use every one that fits before reaching for a free alternative.
 
 **Resource ledger (in every report to the owner):** list what each tool supplied, with counts:
 IconScout downloads (name, type, premium or free), Figma AI generations (credits), free kits
