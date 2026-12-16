@@ -459,6 +459,21 @@ engineer, and write them in `ia-and-flows.md` (interaction spec) and the Figma p
 - Use familiar platform patterns (iOS/Android) for navigation, sheets and payment (Apple Pay,
   Google Pay) so nothing feels foreign.
 
+## Scroll motion and making assets
+Modern sites respond to the scroll; a page that only fades sections in feels static.
+- Plan the page as **pinned scenes scrubbed by scroll** (Apple product pages): each key
+  section pins for 200–300vh and plays as the visitor scrolls, backwards when they scroll up.
+  For example, a product's layers separate, a scene goes from day to night, accessories clip on.
+- Pick the technique per scene (image sequence for 3D, transforms for type and cut-outs, graded
+  plates and a mask for a relight) and write it in a "Scroll" page in Figma: the film, a
+  keyframe strip and the spec (pin height, p ranges, reduced motion, mobile).
+- Show every scene as a rendered scroll film from the real assets before anyone builds it.
+- Make the assets a scene needs when IconScout has none: separate product layers, a 2.5D
+  exploded view rendered from three.js, a relit photo. Real 3D models (image to 3D), Blender
+  exploded views and AI video clips cost money: recommend the tool and wait for the owner's
+  approval of each spend.
+- Read `.claude/playbooks/scroll-motion-and-assets.md` for the techniques, tools and gotchas.
+
 ## Assets (IconScout, the owner has a subscription)
 - Use IconScout first for icons, illustrations, 3D icons and Lottie animations; it is connected.
 - Pick **one icon style** (e.g. line, 2 px) and **one illustration or 3D style** per project and
