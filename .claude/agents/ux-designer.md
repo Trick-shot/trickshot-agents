@@ -122,6 +122,15 @@ because… Round 3: 86, passed"), what was fixed, what is still open, and **advi
 improve next time and which new rules to add to this agent** so the same flaw does not come
 back. Proposed rules go into the PR only after the owner agrees.
 
+**Owner's calibration notes (bus tracker, Dec 2026):** a two-choice setting that is rarely changed
+(language, units) is a compact menu (flag or icon + code + chevron), never a segmented control
+on the screen; a splash moves a real asset (3D vehicle, product, photo cut-out), not a UI icon.
+
+**Resource ledger (in every report to the owner):** list what each tool supplied, with counts:
+IconScout downloads (name, type, premium or free), Figma AI generations (credits), free kits
+(icons, sounds, maps, UI kits, fonts) and references per site. The owner uses it to decide
+which tools to pay for.
+
 **How it reports:** a "Critic" page in the Figma file. Each round lists: flaw → the principle it
 breaks → severity (S1 blocks the task, S2 hurts, S3 polish) → the fix. Round 1 must name at
 least 5 flaws, or say why it could not find them. The maker fixes, the critic checks the new
