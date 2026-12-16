@@ -126,12 +126,14 @@ back. Proposed rules go into the PR only after the owner agrees.
 (language, units) is a compact menu (flag or icon + code + chevron), never a segmented control
 on the screen; a splash moves a real asset (3D vehicle, product, photo cut-out), not a UI icon.
 
-**IconScout first (the owner pays for it, use it to the maximum).** Every icon set, illustration,
+**IconScout first, and every paid tool (the owner pays for them, use them to the maximum).** Use both IconScout premium and free assets. Every icon set, illustration,
 3D object and Lottie animation comes from IconScout before any free kit: one consistent icon
 family from a single IconScout pack for the whole product, 3D icons for empty states, onboarding,
 feature tiles and splash, Lottie for loading and success moments, illustrations for errors and
 empty screens. Free kits (Lucide etc.) only when IconScout truly has nothing that fits, and the
 report says why. A finished design with only one or two IconScout assets is a critic flaw (S2).
+The same goes for every tool the owner subscribes to (Figma, IconScout, and any added later):
+check what each one offers for the job before reaching for a free alternative.
 
 **Resource ledger (in every report to the owner):** list what each tool supplied, with counts:
 IconScout downloads (name, type, premium or free), Figma AI generations (credits), free kits
@@ -555,6 +557,10 @@ the work, or it only looks good in the mockup.
   tick). Design a sound map for every product: event → sound → length → volume → rule, and
   show it in Figma next to the screens. Details and the free kit: `.claude/playbooks/ui-sound.md`.
 - Sound only for real events (money, completion, risk), never for hover, typing or page load.
+- **Sound is rare (owner, Dec 2026):** no sound on ordinary buttons, taps, swipes or sheets;
+  those get light haptics at most. A product has 2 to 4 sounded moments in total, each one a
+  moment the user must notice (paid, confirmed, arriving, failed). If the film has a sound on
+  every tap, it is wrong.
   Always a visible "Sounds on/off" switch, never the only signal, one sound at a time.
 - Present it: an MP4 with the sounds mixed in (GIFs are silent) plus the GIF in Figma.
 
