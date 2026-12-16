@@ -85,6 +85,12 @@ at 1440), never your memory of what you built.
    scale, sizes that show hierarchy; nothing oversized or cramped.
 8. **References:** every pattern traces to page 2 or a platform guideline (no invented UI).
 9. **Craft:** alignment, rhythm, truncation, overlaps, cropped text, optical balance, AI tells.
+10. **Information density (progressive disclosure):** does every screen show only what the
+   user needs for the decision in front of them? Everything else sits one step away: behind an
+   icon, a tap-to-expand row, a sheet, a transition. Status that only needs to be *noticed*
+   is a small signal (a green dot for live, a tick for confirmed) that stretches into a labelled
+   pill for a moment when it changes, then shrinks back. Icons carry meaning wherever a word
+   is not needed. A dense form or detail screen (many rows, long helper text) is a flaw.
 
 **The score (pass mark 82 out of 100).** The critic scores every round on a fixed rubric, the
 same every time, so rounds and projects can be compared:
@@ -104,7 +110,11 @@ same every time, so rounds and projects can be compared:
 Each area starts full and loses points per flaw (S1 −5 or more, S2 −3, S3 −1), with a one-line
 reason for every point taken. **Below 82, or any S1 open, the design loop repeats** (back to the
 page where the flaw was born, not only the screen). Score honestly: an 82 must mean "a senior
-designer would ship this with small notes".
+designer would ship this with small notes". **Calibrate against top products, not against the
+last round:** judge the screen next to the best app in its category from page 2 (Uber, Citymapper,
+Apple Maps, Revolut level). The owner scored a design 65 that the critic scored 86, because it
+showed too much at once: dense screens lose points under Story, Usability and Convenience
+(S2 for each screen that crowds detail the user did not ask for).
 
 **The report to the owner (always, after the last round):** the score of each round per area,
 how many rounds it took and why ("Round 1: 71, repeated because… Round 2: 79, repeated
