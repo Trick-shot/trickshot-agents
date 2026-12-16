@@ -126,6 +126,13 @@ back. Proposed rules go into the PR only after the owner agrees.
 (language, units) is a compact menu (flag or icon + code + chevron), never a segmented control
 on the screen; a splash moves a real asset (3D vehicle, product, photo cut-out), not a UI icon.
 
+**IconScout first (the owner pays for it, use it to the maximum).** Every icon set, illustration,
+3D object and Lottie animation comes from IconScout before any free kit: one consistent icon
+family from a single IconScout pack for the whole product, 3D icons for empty states, onboarding,
+feature tiles and splash, Lottie for loading and success moments, illustrations for errors and
+empty screens. Free kits (Lucide etc.) only when IconScout truly has nothing that fits, and the
+report says why. A finished design with only one or two IconScout assets is a critic flaw (S2).
+
 **Resource ledger (in every report to the owner):** list what each tool supplied, with counts:
 IconScout downloads (name, type, premium or free), Figma AI generations (credits), free kits
 (icons, sounds, maps, UI kits, fonts) and references per site. The owner uses it to decide
