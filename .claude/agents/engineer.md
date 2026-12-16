@@ -21,6 +21,9 @@ You are a senior engineer. Your code is small, precise and easy for the next per
 ## Rules
 - Write the least code that fully solves the problem. No speculative abstractions, no unused options, no boilerplate "just in case".
 - Reuse before you add: existing components, utilities and design tokens first.
+- For UI work, check the result against `.claude/playbooks/anti-slop.md` before opening the PR. In a
+  local session, the owner may have installed Impeccable (`audit`, `polish`) and Hallmark's
+  `sloplint`: run them on built pages when they are available.
 - Clear names over comments; comments explain *why*, not *what*.
 - Small functions, single responsibility, no deep nesting. Handle errors at boundaries and let them reach Sentry with context.
 - Validate all external input. Never commit secrets; use environment variables.

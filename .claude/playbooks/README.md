@@ -19,3 +19,4 @@ request the owner approves. Client repos get the update when their agents are re
 |---|---|
 | [agency-environment.md](agency-environment.md) | Working in a cloud session, or reaching trickshot.tech, the VPS or connectors |
 | [standout-websites.md](standout-websites.md) | Designing or building a marketing site that should feel premium: interactive tools, scroll motion, what to avoid |
+| [anti-slop.md](anti-slop.md) | Designing, building or reviewing any UI: the "never" and "always" lists from the most-starred anti-AI-slop skills |

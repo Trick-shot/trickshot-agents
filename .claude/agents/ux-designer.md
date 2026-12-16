@@ -150,6 +150,22 @@ screens directly, each with a one-line reason tied to that research.
     images as placeholders.
 - **Reference libraries.** Use the Mobbin or Refero MCP tools when they are connected, and the
   browser for Behance and Dribbble.
+- **Anti-slop.** Read `.claude/playbooks/anti-slop.md`, which is distilled from the most-starred
+  design skills: Impeccable, Hallmark, Taste and UI UX Pro Max. Check every design against it
+  before any checkpoint.
+- **Figma Community skills** saved to the owner's Figma account. List them with
+  `get_figma_skill("skill://index.json")` and load the ones that fit:
+  - `better-interface`: interface details, accessibility, type, colour, layout
+  - `superfuture-design-review`: a senior critique ranked from blocking to polish
+  - `find-animation-opportunities`: where motion helps
+  - `ui-state-expander`: the full set of states for a screen or flow
+  - `spacing-audit`: the 4/8 pt spacing check
+  - `desktop-to-mobile`: mobile versions of desktop screens
+  - `usability-test-guide`: stage 6 testing
+  - `anti-ui-slop`: designing from the brand's DNA, not defaults
+  - `camera-pan-and-zoom` and `bento-board-ui`: presentation shots
+  Skills in this list are re-checked at each `/retro`. Drop a skill if it is deprecated or
+  people stop using it.
 
 ## Design for the platform and the moment
 - **Check the platform guidelines live, every project.** Apple and Google change their rules
