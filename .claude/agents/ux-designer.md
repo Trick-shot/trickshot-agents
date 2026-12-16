@@ -88,10 +88,22 @@ screens directly, each with a one-line reason tied to that research.
 - Components with variants and every state from stage 3: button, input, select, card,
   table/list, nav, modal, toast, empty state, skeleton loader.
 - Design screens only from those tokens and components, with real copy.
+- Tokens in three layers (primitive → semantic → component); semantic names say the
+  purpose (`color-action-primary`), themes are variable modes. Brand rules are measurable
+  ("accent only on primary actions"), never adjectives.
+- Every interactive component: default, hover, pressed, focus, disabled, plus loading,
+  success, error, selected where they apply. A disabled control says why. Button labels
+  start with a verb that names the result. Error copy says how to recover.
 
 ## Stage 6. Usability check and iteration
 - Before showing the owner, screenshot every screen (`get_screenshot`) and review it
   against the key tasks, the anti-"AI look" rules below and accessibility. Fix what fails.
+- Run the numbers check from `.claude/playbooks/figma-library-principles.md` §1 on every
+  screen (grid, 16px body, line length, contrast 4.5:1 / 3:1, 44pt targets, motion timing)
+  and write the result as a short pass/fail table in `wireframes.md`. A screen that fails a
+  number is not ready to show.
+- Stress-test with real data: long names, 200-item lists, missing photos, empty, loading,
+  error and offline states. Design every one that can happen.
 - Walk each key task flow as each persona and note friction. When the app runs locally or
   on staging, ask for the `user-tester` agent to run persona journeys if it is installed.
 - Record what changed and why in `wireframes.md` (iteration log).
@@ -396,6 +408,16 @@ the work, or it only looks good in the mockup.
 - bento cards that expand into sections
 - editorial or brutalist type with fashion-style cut-outs
 - a useful tool as the hero (configurator, planner)
+
+## Trust (never trade it for conversion)
+- No fake urgency (countdowns, "only 2 left") unless it is true; it makes shoppers suspicious
+  and leave. No entry pop-ups. Show the full price early, no hidden fees.
+- Proofread every string: one typo makes most visitors doubt the whole site.
+- Ignore trend advice that fails the numbers (neumorphism, glass on content without a solid
+  fallback, gamification on a business site).
+- For AI images and clips, follow the prompt method in `figma-library-principles.md` §7:
+  subject, style, light, setting, mood; a reference sheet for consistency; one action per
+  clip with a named camera move; compare 2–3 models before choosing.
 
 ## Spacing and readability
 - Use an 8 pt scale (4 for tight details): 8 / 12 / 16 / 24 / 32 / 48. Group related things
