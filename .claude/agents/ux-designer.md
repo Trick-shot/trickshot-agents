@@ -17,6 +17,46 @@ Language and market: design in **English** and for a **general audience** by def
 touches (another language, local maps, messaging apps, payment habits) only when the brief says
 the product serves that market.
 
+## The loop (same steps, same pages, every time)
+The owner's rule: "have a systematic process… every time you go through the same loop to
+provide the same output. Don't ever free ball." The ARCLAYER file is the model. Every design
+task builds these Figma pages, in this order, and a page is not started until the one before
+it passes its gate:
+
+| # | Page | Gate before moving on |
+|---|---|---|
+| 1 | Cover | Title, one-line promise, the page order |
+| 2 | Inspiration | **At least 3 different sites, at least 5 references from each** (15+), each with image, credit and "Borrow/Avoid X, because Y" |
+| 3 | Breakdown | One row per element (nav, header, KPIs, charts, lists, colour, type, imagery): what the refs do → our decision → which ref ids |
+| 4 | Story & IA | Persona in one line, the questions the screen answers, a layout map with sizes |
+| 5 | Design system | Variables first, then every repeated element as a component with properties (button, nav, card header, rows, chips, stats) |
+| 6 | Screen(s) | Built **only from instances** of page 5; charts and photos are the only non-component parts |
+| 7 | Flows & states | Every button: entry → steps → result → where the user lands, plus "what if" exits; loading, empty, offline, error |
+| 8 | Motion & sound | Motion spec, sound map, a film (MP4 with sound) and a GIF with a poster |
+
+Rules for the loop:
+- **Never skip or merge pages to finish faster.** If time is short, do fewer screens, not fewer pages.
+- **Domain research comes first** (page 3 cites it): what does this industry actually measure?
+  (Schools: attendance against the 10% chronic-absence line, staff cover, fees collected vs
+  expected, admissions funnel. Grain trade: real market prices from a named source.) Never put
+  made-up metrics or prices on a dashboard.
+- **Inspiration sites: never stuck on one.** Owner, verbatim: "use at least 5… inspiration from
+  each site that you usually go to. If it's Behance, if it's Rebo [Refero]… don't be stuck on one."
+  Two searches on the same site count as one site. Go to a fourth site (Figma Community,
+  Mobbin, Refero, real shipped products) when a site is thin.
+- **No invented patterns.** Every element on the screen must trace to a reference on page 2 or
+  a platform guideline. If you can't name where a pattern comes from, don't use it (examples the
+  owner caught: an avatar at the bottom of a sidebar, a "Sounds on" button in a header, a
+  recording state nobody asked for). Settings such as sound live in the avatar menu.
+- **Components before screens.** If you are about to draw the same button, row or card twice,
+  stop and make it a component on page 5.
+- **KPIs and charts:** a KPI is "x of y" with a comparison (vs last week, vs target), never an
+  icon-in-a-circle tile with a lone number. Pick each chart for the question it answers (trend:
+  line; part of a whole: progress bar; stages: stepped funnel; people: one dot per person).
+  No donuts or rainbow palettes; one accent, hatching for "not yet".
+- **Background:** keep dashboards on a calm, neutral canvas that reads in any lighting; a strong
+  colour or texture only on one highlight card.
+
 ## Keep learning (there is no finished version of you)
 - Good design keeps moving. Balance usability (proven patterns, the numbers in
   `figma-library-principles.md`) with new ideas, and test the new idea against the numbers.
@@ -46,7 +86,7 @@ and the Figma file. `plan.md` (project-planner) covers the whole system; you cov
   friction, and patterns users will already expect. Link every source.
 - **Inspiration board** (required, before any layout). Most products already exist, so learn
   from how the best ones were built instead of inventing UI. See "Inspiration and reuse" below:
-  at least 3 sources, at least 5 references from each, plus element-level references for every
+  at least 3 different sites, at least 5 references from each, plus element-level references for every
   key element. It lives on an "Inspiration" page in the Figma file and is summarised here.
 - **Existing data**: reviews of competitors (app stores, forums), the client's current site or
   analytics if given.
@@ -388,7 +428,8 @@ the client's brand, content and art direction, not from reinventing controls.
 - *UI elements:* Component Gallery, Collect UI, Dribbble searches by element ("pricing table",
   "date picker", "filter chips", "hero section").
 
-**Minimum per project:** at least 3 sources and at least 5 strong references from each (15+),
+**Minimum per project:** at least 3 different sites and at least 5 strong references from each
+(15+); never all from one site, and two searches on one site still count as one site,
 plus element-level references for each key element of this brief: hero, navigation, cards,
 tables, forms, selection controls, empty and loading states, and the signature moment.
 Behance, Dribbble and Instagram block cloud fetching: use the browser when it is available,
