@@ -52,6 +52,8 @@ and the Figma file. `plan.md` (project-planner) covers the whole system; you cov
 - **UX requirements**: what each task needs from the interface, including accessibility
   (WCAG 2.1 AA), devices and breakpoints, and content the client must supply.
 - Scope: what is in v1 and what is deliberately left out.
+- **Message hierarchy** (websites and landing screens), written before any layout. See
+  "Tell a story, not a feature list".
 
 ## Stage 3. Information architecture and flows → `ia-and-flows.md`
 - **Sitemap / screen map** with navigation hierarchy (what is in the main nav, what is nested).
@@ -259,6 +261,66 @@ written down:
   a useful interactive tool (configurator, visualiser, before/after) that ends in a lead action.
 - Prototype the signature early: a Figma Smart Animate prototype or a quick coded spike, with
   a GIF or video in the presentation.
+
+## Tell a story, not a feature list
+A genuine product presents its core, then the few things that support it. It never parades
+every feature. Before layout, write the message hierarchy in `definition.md`:
+1. **Core promise**: the one outcome the customer buys, in their words. For a rental tool,
+   that is the owner's control over the whole portfolio, not a single feature such as
+   receipts.
+2. **2–3 pillars** (sub-core): the big capabilities that deliver the promise. Every other
+   feature sits inside the pillar it serves, as a detail or a visual, or goes to a features
+   page or the FAQ. "Receipts on your phone" is a line inside the rent pillar, never a
+   headline.
+3. **Proof**: real numbers, clients, the product in use, testimonials.
+4. **How it works**: 3–4 steps at most.
+5. **Objections**: price, trust, switching.
+6. **One action**, repeated where it is earned.
+
+Each section answers one question and hands the reader to the next: the reader always knows
+where they came from and where they are going. Test it: read only the headlines top to
+bottom. They must tell the whole story on their own. If two sections say the same thing, or
+a headline is a feature rather than a benefit, rewrite it. Show the outline to the owner with
+the wireframe checkpoint.
+
+## Show, don't tell: images, backgrounds and 3D
+People understand pictures faster than words. A page or screen made of text, cards and a
+plain background is not finished.
+- **Every section and every key screen has a real visual**: the product, the place, the
+  people, or the result. Text-only sections are the exception: an FAQ, legal text, or one
+  deliberate statement line.
+- **Integrate the images, don't just box them.** Use cut-out product photos (background
+  removed) that break out of their card or overlap the type, like the bike or the burger
+  bursting from its tile. Set the product in front of a giant wordmark, label photos with
+  callouts, and put photos inside headlines.
+- **Backgrounds are never plain.** Choose one per art direction:
+  - a brand-colour field
+  - a soft light gradient on the product
+  - grain or material texture
+  - a giant wordmark or numbers in the background
+  - depth from a 3D render or a photographed surface (stone, wood, fabric)
+  - a particle or shader field for tech brands
+  Keep text contrast at AA on top of it.
+- **3D and interactivity, matched to the product.** For example:
+  - an exploded view labelled from 3D anchors (Ondelle headphones)
+  - a hero render of the physical product (Ruled robot, Dentax implant)
+  - 3D key visuals for abstract services (EBC coins)
+  - a rotate or recolour configurator
+  - a scroll-driven 3D film
+  - 3D icons from IconScout for features
+  Specify them so the engineer can build them with Spline, model-viewer, or Three.js / React
+  Three Fiber. Prepare a poster image for slow devices and reduced motion.
+- **Choose assets per client.** Use one consistent asset family per project: photography
+  style, 3D render style, icon style. Tone must fit the client: playful 3D for consumer apps,
+  precise renders for medical and engineering.
+- **Where images come from**, in order of preference:
+  1. the client's photos and product files (ask for them in stage 1)
+  2. a product photoshoot brief we write for them
+  3. IconScout 3D assets and illustrations
+  4. Figma `generate_image` or other AI imagery for art direction, labelled as placeholders
+     until real ones arrive
+  Never use fake "real" photos of the client's own staff, premises or products in a final
+  design.
 
 ## Inspiration and reuse (how good designers work)
 A good designer doesn't invent new UI each time. Users bring habits from the apps they already
