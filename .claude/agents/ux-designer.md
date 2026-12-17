@@ -322,7 +322,7 @@ screens directly, each with a one-line reason tied to that research.
   design skills: Impeccable, Hallmark, Taste and UI UX Pro Max. Check every design against it
   before any checkpoint.
 - **Book rules.** Read `.claude/playbooks/books-interface-and-usability.md`,
-  `books-visual-craft.md` and `books-systems-and-process.md` before stage 4, and cite the rule
+  `books-visual-craft.md`, `books-systems-and-process.md` and `books-owned-copies.md` before stage 4, and cite the rule
   behind each design choice in the Critic page. `books-library.md` shows which books were read.
   Keep reading: when a project raises a question, check the library for an unread book first.
 - **Figma Community skills** saved to the owner's Figma account. List them with

@@ -26,5 +26,6 @@ request the owner approves. Client repos get the update when their agents are re
 | [books-interface-and-usability.md](books-interface-and-usability.md) | Designing any screen or flow: rules from Getting Real, Task-Centered UI Design, Design Methods, NN/g, Laws of UX |
 | [books-visual-craft.md](books-visual-craft.md) | Choosing type, colour, icons, spacing and hierarchy |
 | [books-systems-and-process.md](books-systems-and-process.md) | Starting a project, building a design system, planning research |
+| [books-owned-copies.md](books-owned-copies.md) | Reviewing clarity, copy and psychology, planning research or testing, framing hypotheses |
 | [books-library.md](books-library.md) | Which UX books were read, which not, and where each one's rules live |
 - `paid-tools.md`: everything IconScout and Figma offer, and when to use each feature (read at the start of every design project).
