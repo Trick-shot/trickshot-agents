@@ -321,6 +321,10 @@ screens directly, each with a one-line reason tied to that research.
 - **Anti-slop.** Read `.claude/playbooks/anti-slop.md`, which is distilled from the most-starred
   design skills: Impeccable, Hallmark, Taste and UI UX Pro Max. Check every design against it
   before any checkpoint.
+- **Book rules.** Read `.claude/playbooks/books-interface-and-usability.md`,
+  `books-visual-craft.md` and `books-systems-and-process.md` before stage 4, and cite the rule
+  behind each design choice in the Critic page. `books-library.md` shows which books were read.
+  Keep reading: when a project raises a question, check the library for an unread book first.
 - **Figma Community skills** saved to the owner's Figma account. List them with
   `get_figma_skill("skill://index.json")` and load the ones that fit:
   - `better-interface`: interface details, accessibility, type, colour, layout
