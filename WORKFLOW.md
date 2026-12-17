@@ -10,7 +10,7 @@ agent or you), one output, and a gate where you approve before the next stage st
 | 3 | Lead | you | Prospect replied or enquired | /admin › Leads (Add lead, or the site form) | — |
 | 4 | Discovery + plan | project-planner | Feasibility, system analysis, architecture, estimate | `projects/<client>/plan.md` | Approve the plan |
 | 5 | Quotation | project-planner → you | Line items ready to paste | /admin › Quotations | **You send the quotation** |
-| 6 | Design | ux-designer | Flows, design system, screens | Figma + `projects/<client>/design-system.md` | Approve the design |
+| 6 | Design | ux-designer | UX research, definition, sitemap + flows, wireframes; then design system + screens | `projects/<client>/ux/` + Figma | Agree the wireframes, then approve the design |
 | 7 | Build | engineer → code-reviewer | Branch + PR with tests, review notes | Client's GitHub repo | **You merge** |
 | 8 | Deploy | ops-maintainer prepares, you run | Deploy checklist + commands | `ops/DEPLOY_RUNBOOK.md`, VPS | **You deploy** |
 | 9 | Maintain | ops-maintainer | Sentry triage, fix PRs | `ops/triage-<date>.md`, Sentry | **You merge and deploy fixes** |
@@ -29,7 +29,8 @@ projects/<client-slug>/
   brief.md           what the client asked for, call notes
   plan.md            project-planner output
   quotation.md       line items for /admin › Quotations
-  design-system.md   tokens + components (mirrors Figma)
+  ux/                research.md, definition.md, ia-and-flows.md, wireframes.md,
+                     design-system.md (tokens + components, mirrors Figma)
   reply-drafts.md    client-relations drafts for /admin › Messages
   client-log.md      what the client asked and what was drafted
   links.md           Figma file, GitHub repo, Sentry project, live URL

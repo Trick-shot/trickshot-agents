@@ -18,3 +18,9 @@ request the owner approves. Client repos get the update when their agents are re
 | Playbook | Read it when |
 |---|---|
 | [agency-environment.md](agency-environment.md) | Working in a cloud session, or reaching trickshot.tech, the VPS or connectors |
+| [standout-websites.md](standout-websites.md) | Designing or building a marketing site that should feel premium: interactive tools, scroll motion, what to avoid |
+| [anti-slop.md](anti-slop.md) | Designing, building or reviewing any UI: the "never" and "always" lists from the most-starred anti-AI-slop skills |
+| [scroll-motion-and-assets.md](scroll-motion-and-assets.md) | Designing a scroll-driven page (pinned scenes, image sequences, relights), making 3D layers, exploded views and short clips, presenting work in device mockups, or picking a paid motion or 3D tool |
+| [figma-library-principles.md](figma-library-principles.md) | Designing or reviewing any screen: the measurable checklist (grid, type, contrast, targets, motion), states, tokens, trust rules, and how to prompt AI images and clips |
+| [ui-sound.md](ui-sound.md) | Designing any product: which events get a sound, the free snd-lib kit, volume and priority rules, how to present sound in a demo |
+- `paid-tools.md`: everything IconScout and Figma offer, and when to use each feature (read at the start of every design project).
