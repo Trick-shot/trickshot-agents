@@ -13,7 +13,7 @@ default stack apply here in full:
 - Lessons: `LESSONS.md`. Add one with `/lesson` whenever something surprises you.
 
 ## Agents available here
-project-planner, ux-designer, engineer, code-reviewer, ops-maintainer, client-relations
+project-planner, ux-designer, engineer, code-reviewer, user-tester, ops-maintainer, client-relations
 (in `.claude/agents/`). Lead finding and outreach stay in the trickshot-agents repo.
 
 ## Before you start any task

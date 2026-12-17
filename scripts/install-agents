@@ -16,7 +16,7 @@ target="$(cd "$target" && pwd)"
 [[ "$src" != "$target" ]] || { echo "target is the agents repo itself" >&2; exit 2; }
 
 # Agents that work on client projects (lead-scout and outreach-writer stay in this repo).
-agents=(project-planner ux-designer engineer code-reviewer ops-maintainer client-relations)
+agents=(project-planner ux-designer engineer code-reviewer user-tester ops-maintainer client-relations)
 skills=(lesson retro)
 
 # 1. Shared files: always refreshed from this repo.

@@ -41,6 +41,7 @@ website, or only an unprofessional one (see `pipeline/icp.md`).
 | Client relations | hello@trickshot.tech on Zoho Mail (drafts only), Agent API (read-only) |
 | UI/UX | Figma (designs, design system), IconScout (icons, illustrations, Lottie) |
 | Code | GitHub, the stack above |
+| User testing | Playwright + axe on local or staging builds, never on production data |
 | Deploy | VPS over SSH, run by the owner (agents prepare the commands) |
 | Maintenance | Sentry |
 

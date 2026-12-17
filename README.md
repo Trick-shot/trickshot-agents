@@ -4,7 +4,7 @@ Claude Code agents for running Trickshot.tech: finding clients, planning project
 designing, building, reviewing and maintaining software.
 
 - **[ARCHITECTURE.md](ARCHITECTURE.md)**: the agent roster, handoffs and approval gates.
-- **[WORKFLOW.md](WORKFLOW.md)**: the standard 9-stage workflow and where each output lives.
+- **[WORKFLOW.md](WORKFLOW.md)**: the standard workflow and where each output lives.
 - **[CLAUDE.md](CLAUDE.md)**: house rules every agent follows (stack, principles, folders).
 - **`.claude/agents/`**: one file per agent.
 - **`ops/DEPLOY_RUNBOOK.md`**: VPS deploy template (Nginx + Gunicorn).
@@ -21,6 +21,7 @@ Open this repo in Claude Code and ask in plain words, for example:
 - "Use lead-scout to find 10 restaurants in Hongdae without a website."
 - "Use outreach-writer to draft messages for the top 3 leads."
 - "Run project-planner on projects/acme/brief.md."
+- "Use user-tester to test the reservation flow as the customers in the plan."
 - "Use ops-maintainer to triage Sentry for the last 24 hours."
 - "Use client-relations to draft replies to this week's client messages."
 
