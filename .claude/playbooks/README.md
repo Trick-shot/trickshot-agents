@@ -27,5 +27,6 @@ request the owner approves. Client repos get the update when their agents are re
 | [books-visual-craft.md](books-visual-craft.md) | Choosing type, colour, icons, spacing and hierarchy |
 | [books-systems-and-process.md](books-systems-and-process.md) | Starting a project, building a design system, planning research |
 | [books-owned-copies.md](books-owned-copies.md) | Reviewing clarity, copy and psychology, planning research or testing, framing hypotheses |
+| [ux-mistakes-ledger.md](ux-mistakes-ledger.md) | Starting any design task: every mistake that gave the owner a bad output, and the rule that prevents it (the ux-critic checks each row) |
 | [books-library.md](books-library.md) | Which UX books were read, which not, and where each one's rules live |
 - `paid-tools.md`: everything IconScout and Figma offer, and when to use each feature (read at the start of every design project).
