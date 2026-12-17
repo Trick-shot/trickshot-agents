@@ -28,3 +28,4 @@ Format: what happened → what the owner got → rule from now on.
 | 18 | Kept the pirate-site route open (Z-Library) | A refusal and wasted time | Use only the owner's own copies and free, legal sources |
 | 19 | Picked icons by name or tag | Wrong icons ("Point Up" was a house) | Look at a contact sheet of the pack before choosing |
 | 20 | Figma slips: "Semi Bold" vs "SemiBold" (Inter uses "Semi Bold"), sizes lost when reparenting into a component | Failed calls, 100x100 components | Verify font styles with `listAvailableFontsAsync`. Set sizing modes after reparenting, then `resize()` |
+| 21 | The strict critic subtracted points for what a showcase cannot show and scored classy Behance work 52 to 75 (owner: 90 to 95) | A critic nobody could satisfy, so a 95 pass mark was unreachable | Calibrate in both directions: place a design against the owner's scored set first, never subtract for what the format cannot show, and report process failures in a separate gate |
