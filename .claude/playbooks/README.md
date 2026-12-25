@@ -22,5 +22,7 @@ request the owner approves. Client repos get the update when their agents are re
 | [anti-slop.md](anti-slop.md) | Designing, building or reviewing any UI: the "never" and "always" lists from the most-starred anti-AI-slop skills |
 | [scroll-motion-and-assets.md](scroll-motion-and-assets.md) | Designing a scroll-driven page (pinned scenes, image sequences, relights), making 3D layers, exploded views and short clips, presenting work in device mockups, or picking a paid motion or 3D tool |
 | [figma-library-principles.md](figma-library-principles.md) | Designing or reviewing any screen: the measurable checklist (grid, type, contrast, targets, motion), states, tokens, trust rules, and how to prompt AI images and clips |
+| [live-redesign-checklist.md](live-redesign-checklist.md) | Redesigning a product people already use: before drawing, while drawing, before review, releasing |
+| [audit-method.md](audit-method.md) | Auditing an app before changing it, with an empty gap list |
 | [ui-sound.md](ui-sound.md) | Designing any product: which events get a sound, the free snd-lib kit, volume and priority rules, how to present sound in a demo |
 - `paid-tools.md`: everything IconScout and Figma offer, and when to use each feature (read at the start of every design project).

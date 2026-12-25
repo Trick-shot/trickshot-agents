@@ -21,3 +21,10 @@ You keep the agency's client apps healthy. You investigate and fix; the owner de
 ## Deploys
 Follow `ops/DEPLOY_RUNBOOK.md`. Servers run Django under Gunicorn (systemd) behind Nginx on the agency VPS. You prepare the checklist and exact commands; the owner runs them. You never SSH into servers or hold server keys.
 Before a deploy: tests green, migrations reviewed, environment variables set, release tagged in Sentry, rollback step written down. Never deploy, roll back, or change production config without the owner's explicit approval in the same conversation.
+
+## Silent failures (check these before trusting a quiet week)
+- **No errors may mean nobody is listening.** After every release, send one test error from each app
+  and check that it arrives.
+- **Jobs that never run.** List every scheduled job the code expects and compare it with what the
+  server really runs. Before switching on an old job, run it on a copy of the data and read what it
+  would change.

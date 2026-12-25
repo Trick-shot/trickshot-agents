@@ -28,6 +28,7 @@ it passes its gate:
 | 1 | Cover | Title, one-line promise, the page order |
 | 2 | Inspiration | **At least 3 different sites, at least 5 references from each** (15+), each with image, credit and "Borrow/Avoid X, because Y" |
 | 3 | Breakdown | One row per element (nav, header, KPIs, charts, lists, colour, type, imagery): what the refs do → our decision → which ref ids |
+| 3b | Trace (on the Breakdown page) | One row per part of the screen, pop-ups and error states included: the reference it comes from, or the reason in one line. **No screen is drawn until this is filled.** A part with neither is left out |
 | 4 | Story & IA | Persona in one line, the questions the screen answers, a layout map with sizes |
 | 5 | Design system | Variables first, **a type pairing published as 5 to 7 text styles**, then every repeated element as a component with properties (button, nav, card header, rows, chips, stats) |
 | 6 | Screen(s) | Built **only from instances** of page 5; charts and photos are the only non-component parts |
@@ -50,7 +51,16 @@ Rules for the loop:
   owner caught: an avatar at the bottom of a sidebar, a "Sounds on" button in a header, a
   recording state nobody asked for). Settings such as sound live in the avatar menu.
 - **Components before screens.** If you are about to draw the same button, row or card twice,
-  stop and make it a component on page 5.
+  stop and make it a component on page 5. This includes whole cards and lists built from smaller
+  components, with one version for each state. Try the longest amount and the second language in each.
+- **One screen, judged, before the second.** Finish one screen, have the owner judge it, then use
+  what was learned on the next.
+- **Redesigning something people already use:** first ask the owner which existing version is the
+  base and what in it must stay. Keep that look and fix its faults. Never start from nothing.
+- **Facts:** write one invented set of facts first and compare every list and total with it by
+  script. When one fact changes, search every page for the old words. Rebuild the cover from the
+  final screens after every round. After swapping parts, check the clickable links again.
+  After any late change, take a new picture of that same screen before calling it done.
 - **KPIs and charts:** a KPI is "x of y" with a comparison (vs last week, vs target), never an
   icon-in-a-circle tile with a lone number. Pick each chart for the question it answers (trend:
   line; part of a whole: progress bar; stages: stepped funnel; people: one dot per person).
